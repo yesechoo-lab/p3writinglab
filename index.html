@@ -1,0 +1,2517 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Paper 3 Writing Lab</title><style>
+:root{--ink:#111;--muted:#666;--line:#dedede;--soft:#f8f8f8;--violet:#6c24dc;--lavender:#eee8fd}*{box-sizing:border-box}body{margin:0;background:#fafafa;font-family:Arial,Helvetica,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}button,select,input{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #a78bfa;outline-offset:3px}button{transition:background .14s,color .14s}button:hover{filter:brightness(.97)}.shell{max-width:1160px;margin:26px auto;background:white;border:1px solid var(--line);border-radius:24px;padding:28px 26px 32px}header{display:flex;justify-content:space-between;align-items:flex-start}h1{font-size:30px;letter-spacing:-.9px;margin:0 0 20px;font-weight:700}header p{color:var(--muted);font-size:20px;margin:0}.iconbutton{border:0;background:transparent;border-radius:10px;display:grid;place-items:center;width:36px;height:36px;color:#555}.iconbutton svg{width:22px;height:22px}.rule{border:0;border-top:1px solid var(--line);margin:30px 0}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}.tile{text-align:left;border:0;border-radius:18px;background:var(--soft);min-height:110px;padding:18px;display:flex;flex-direction:column;gap:17px;font-size:23px;letter-spacing:-.45px;font-weight:500}.tile svg{width:25px;height:25px;color:#555}.tile.active{background:var(--lavender);color:var(--violet)}.tile.active svg{color:#7935e7}.tile span{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.tile small{font-size:13px;font-weight:400;color:var(--muted);letter-spacing:0}.tile.active small{color:#8653cc}h2{font-size:26px;margin:0 0 20px;letter-spacing:-.5px}.chips,.tabs,.toolbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.chip{border:1.5px solid #d7d7d7;border-radius:999px;padding:7px 17px;background:white;color:#555;font-size:19px;white-space:nowrap}.chip.active{background:#111;border-color:#111;color:#fff}.tabs{gap:13px;margin:20px 0}.tab{border:0;border-radius:999px;background:transparent;padding:10px 23px;color:#777;font-size:20px;font-weight:500}.tab.active{color:#111;background:#f0f0f0}.toolbar{justify-content:space-between;margin:0 0 16px;gap:12px}.select{padding:8px 11px;border:1px solid var(--line);border-radius:9px;background:#fff;color:#555;max-width:100%;font-size:14px}.count{font-size:14px;color:var(--muted)}.panel{background:var(--soft);border-radius:18px;padding:24px}.panel h3{margin:0;font-size:23px;letter-spacing:-.4px}.panel .intro{font-size:14px;color:var(--muted);margin:8px 0 20px;line-height:1.5}.record{background:white;border:1px solid #e6e6e6;border-radius:13px;margin-top:12px;overflow:hidden}.record-head{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;padding:16px 18px;border:0;background:white}.record-head strong{font-size:17px;display:block;line-height:1.4}.record-head .sub{font-size:13px;color:#737373;display:block;margin-top:5px}.record-head svg{flex-shrink:0;width:20px;height:20px;color:#777;transition:transform .15s}.record.open .record-head svg{transform:rotate(180deg)}.record-body{padding:0 20px 20px;display:none}.record.open .record-body{display:block}.record-body h4{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#777;margin:20px 0 8px}.record-body .question,.record-body .sample{line-height:1.7;font-size:16px;overflow-wrap:anywhere}.record-body .sample{border-top:1px solid #e5e5e5;padding-top:8px}.record-body p{margin:0 0 13px}.record-body h1,.record-body h2,.record-body h3,.record-body h4:not(.label){font-size:17px;margin:16px 0 8px;letter-spacing:0;text-transform:none;color:#222}.record-body blockquote{margin:0;padding:0}.record-body hr{border:0;border-top:1px solid #e5e5e5}.record-body ul{padding-left:22px}.record-body a,.source a{color:var(--violet)}.note{font-size:13px;color:#70582b;background:#fbf5e9;padding:9px 12px;border-radius:7px;margin:12px 0;line-height:1.55}.source{font-size:12px;color:#777;margin:18px 0 0;line-height:1.55}.step{background:white;border:1px solid #e7e7e7;border-radius:13px;padding:18px 20px;margin-top:12px}.step h4{font-size:18px;margin:0 0 10px}.step .what{margin:0 0 12px;font-size:16px;line-height:1.65}.step .how{color:#666;font-size:14px;line-height:1.65;margin:0 0 12px}.expressions{background:#f6f3fc;border-radius:9px;padding:10px 14px;font-size:16px;line-height:1.65;color:#503584}.expressions div+div{margin-top:5px}.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.smallbtn{border:1px solid #dedede;background:#fff;border-radius:8px;padding:7px 11px;font-size:13px;color:#555}.smallbtn:hover{background:#f0f0f0}.empty{color:#666;padding:30px 0;text-align:center}.footer{color:#777;font-size:12px;line-height:1.5;margin:24px 0 0}.actual{border-left:2px solid #d9c9f8;padding:7px 0 7px 12px;margin-top:14px;font-size:14px;line-height:1.6}.actual small{display:block;color:#777}.actual em{color:#333}.backlink{font-size:13px;color:var(--violet);border:0;background:none;padding:0;margin-top:10px}.hide{display:none!important}@media(max-width:650px){.shell{margin:10px;padding:18px 14px;border-radius:18px}h1{font-size:24px;margin-bottom:12px}header p{font-size:16px}.rule{margin:22px 0}.tiles{gap:7px}.tile{padding:12px;min-height:90px;gap:11px;font-size:15px;border-radius:13px}.tile svg{width:22px;height:22px}.tile span{display:block}.tile small{display:block;margin-top:3px;font-size:11px}h2{font-size:22px}.chip{font-size:15px;padding:6px 12px}.tab{font-size:16px;padding:9px 14px}.tabs{gap:4px}.panel{padding:15px}.record-head{padding:13px}.record-body{padding:0 14px 14px}.step{padding:15px}.panel h3{font-size:20px}}@media print{body{background:#fff}.shell{margin:0;padding:0;max-width:none;border:0}.tiles,.chips,.tabs,.toolbar,.iconbutton,.rule,.smallbtn,.backlink,.footer{display:none!important}.panel,.step,.record{background:white;border:0;padding:0}.record-head{padding:12px 0}.record-body{display:block!important;padding:0}.record-head svg{display:none}.record{break-inside:auto}.step{break-inside:avoid}.expressions{background:white;padding-left:0;color:#333}.panel h3{margin-top:15px}.source{font-size:10pt}.note{background:white;border-left:2px solid #999}h1{font-size:24px}.record-body .sample,.record-body .question{font-size:11pt}}
+
+/* Vocab Center inspired visual layer. No changes to content or application logic. */
+@media screen {
+:root{--ink:#17171a;--muted:#85838d;--line:#eeedf1;--soft:#f7f7f9;--violet:#7952c5;--lavender:#eee8fa}
+body{background:#fff;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif;font-size:14px}
+.shell{max-width:1000px;margin:0 auto;padding:44px 28px 56px;background:transparent;border:0;border-radius:0}
+header{align-items:center}h1{font-size:28px;font-weight:680;letter-spacing:-1.05px;line-height:1.22;margin:0 0 8px}header p{font-size:14px;color:var(--muted);letter-spacing:0}
+.iconbutton{width:38px;height:38px;border-radius:12px;background:#f5f4f7;color:#77717e}.iconbutton svg{width:19px;height:19px}
+.rule{border-color:#eeedf0;margin:25px 0}
+.tiles{gap:10px}.tile{min-height:85px;padding:15px 16px;gap:10px;font-size:15px;line-height:1.3;font-weight:550;letter-spacing:-.18px;border:1px solid transparent;border-radius:15px;background:#f6f6f8;transition:background .16s ease,border-color .16s ease,color .16s ease}
+.tile svg{width:21px;height:21px;color:#a58bd8}.tile.active{background:#eee8fa;border-color:#e8dff7;color:#7045bc}.tile.active svg{color:#8b63d1}.tile small{font-size:11px;color:#a09da7;font-weight:500}.tile.active small{color:#987bc9}.tile:hover{background:#f0edf5;filter:none}.tile.active:hover{background:#eae2f8}
+h2{font-size:22px;font-weight:670;letter-spacing:-.55px;margin:0 0 14px}.chips{gap:7px}.chip{font-size:13px;font-weight:500;line-height:1.35;padding:7px 13px;border:1px solid #e5e4e9;color:#66636d;background:#fff}.chip.active{background:#18181b;border-color:#18181b;color:#fff}
+.tabs{gap:4px;margin:18px 0 16px;padding:4px;width:max-content;max-width:100%;background:#f4f3f6;border-radius:12px}.tab{border-radius:9px;padding:8px 17px;font-size:13px;line-height:1.3;color:#817d88;font-weight:550}.tab.active{background:#fff;color:#19181c;box-shadow:0 1px 3px #1915250c}
+.toolbar{margin-bottom:16px}.count{font-size:12px;color:#96919d}.select{font-size:12px;padding:7px 10px;border-radius:9px;border-color:#e9e7ed;color:#6c6873;background:#faf9fb}
+.panel{background:transparent;border-radius:0;padding:0}.panel h3{font-size:20px;font-weight:670;letter-spacing:-.4px}.panel .intro{font-size:12px;color:#928d9a;margin:5px 0 16px;line-height:1.5}
+.step{border:1px solid #efedf2;background:#faf9fb;border-radius:16px;padding:19px 21px;margin:0 0 11px}.step h4{font-size:16px;font-weight:650;letter-spacing:-.15px;margin:0 0 9px}.step .what{font-size:14px;color:#515059;margin:0 0 13px;line-height:1.65}.expressions{border-radius:10px;background:#f0ebfa;color:#624596;font-size:14px;line-height:1.65;padding:12px 15px}.expressions div+div{margin-top:6px}
+.record{border:1px solid #eeedf1;background:#faf9fb;border-radius:14px;margin-top:9px}.record-head{background:transparent;padding:15px 17px}.record-head strong{font-size:15px;letter-spacing:-.1px;font-weight:620}.record-head .sub{font-size:12px;color:#898492;margin-top:4px}.record-head svg{width:18px;height:18px;color:#a08ac7}.record-body{padding:0 17px 17px}.record-body .sample,.record-body .question{font-size:15px;line-height:1.8}.record-body h4.label{font-size:11px;color:#827891}.record-body h1,.record-body h2,.record-body h3,.record-body h4:not(.label){font-size:16px}.smallbtn{font-size:12px;border:0;border-radius:9px;background:#19191c;color:white;padding:8px 12px}.smallbtn:hover{background:#333}.footer{font-size:11px;color:#aaa6b0;margin-top:26px}.note{font-size:12px}.backlink{font-size:12px}.source{font-size:11px}
+}
+@media screen and (max-width:650px){.shell{padding:26px 15px 35px;margin:0}h1{font-size:23px}header p{font-size:12px}.tiles{gap:7px}.tile{padding:12px 10px;min-height:79px;font-size:13px;gap:7px;border-radius:12px}.tile svg{width:19px;height:19px}.tile small{font-size:10px}.rule{margin:20px 0}h2{font-size:20px}.chip{font-size:12px;padding:6px 10px}.tab{font-size:12px;padding:8px 12px}.panel h3{font-size:18px}.step{padding:15px;border-radius:13px}.step h4{font-size:15px}.step .what,.expressions{font-size:13px}.expressions{padding:10px 12px}.record-body .sample,.record-body .question{font-size:14px}.toolbar{gap:8px}}
+
+</style></head><body><main class="shell"><header><div><h1>Paper 3 Writing Lab</h1><p>2012–2026 · Part B2</p></div><button class="iconbutton" id="print" title="Export current view as PDF" aria-label="Export current view as PDF"></button></header><hr class="rule"><div class="tiles" id="tiles"></div><hr class="rule"><h2 id="typeTitle"></h2><div class="chips" id="chips"></div><div class="tabs" id="tabs" role="tablist"></div><div class="toolbar"><div class="count" id="count"></div><select class="select" id="audience" aria-label="Filter by audience"></select></div><section class="panel" id="panel"></section><p class="footer">DSE TREASURE · supplied HTML transcriptions · 45 tasks / 42 substantial samples / 3 fragments. Text types, audiences and teaching templates are editorial classifications; source wording and scores have not been independently checked against HKEAA scans.</p></main>
+<script id="data" type="application/json">{
+  "records": [
+    {
+      "id": "2012-T8",
+      "year": 2012,
+      "task": 8,
+      "type": "Website / Information",
+      "purpose": "Introduction",
+      "audience": "Survey respondents",
+      "title": "Task 8: Introduction for Survey on Communication Barriers",
+      "question": "<p><strong>Task 8: Introduction for Survey on Communication Barriers<\/strong><\/p>\n<p>Craft an introduction for the survey addressing the obstacles to effective communication, drawing on information from the B2 Data File and your notes. Aim for about 150 words.<\/p>\n",
+      "sample": "<p>Communication barriers are factors that hinder the exchange of information, making it difficult to understand messages. In Hong Kong, three main barriers include noise, time constraints, and inattentiveness.<\/p>\n<p>Noise obstructs comprehension, especially on bustling roads like Nathan Road with heavy traffic and crowds. The excessive noise not only disrupts conversations but also elevates stress levels and blood pressure, whether people are on the phone or not.<\/p>\n<p>Time is another barrier. The fast-paced lifestyle in Hong Kong leaves people hurried and less inclined to engage in conversations. This can make individuals feel ignored and disrespected when interrupted or dismissed, potentially causing businesses to lose customers if their inquiries go unanswered.<\/p>\n<p>Inattention is a further barrier to communication. It’s not just a matter of time; sometimes people show little respect for newcomers, making them feel undervalued.<\/p>\n<p>A research article titled “Tracking Hong Kong Newcomers” indicates that over 80% of respondents say their children lack opportunities to make friends, which is a consequence of people not listening to others.<\/p>\n<p>The Cultural Commons conducted an online survey on communication barriers, and these are the findings.<\/p>\n",
+      "label": "Lv5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "定义与三类障碍 → 分别解释噪声、时间和注意力 → 引用研究 → 引出调查结果"
+    },
+    {
+      "id": "2012-T9",
+      "year": 2012,
+      "task": 9,
+      "type": "Website / Information",
+      "purpose": "Advice",
+      "audience": "Website readers",
+      "title": "Task 9: Advice Page for Cultural Commons Website",
+      "question": "<p><strong>Task 9: Advice Page for Cultural Commons Website<\/strong><\/p>\n<p>Complete the advice page for the Cultural Commons website using details from the B2 Data File and your notes. Write approximately 200 words.<\/p>\n",
+      "sample": "<h3><strong>Eye Contact<\/strong><\/h3>\n<p>Eye contact is a common form of non-verbal communication, but its interpretation varies by culture. Prolonged eye contact can signal aggression, interest, or a desire for a romantic relationship, depending on the context. Therefore, it is important to be mindful of eye contact and the situation you are in.<\/p>\n<h3><strong>Arms<\/strong><\/h3>\n<p>Folding your arms can convey negative impressions. A 2008 survey by Amotachi found that 40% of respondents associated folded arms with rejection and disagreement, while 17% found it confusing. To avoid misunderstanding, it’s best to keep your arms in a neutral position, such as loosely clasped in front of you.<\/p>\n<h3><strong>Standing<\/strong><\/h3>\n<p>Your stance can influence how listeners perceive you during presentations. Research by De Frietas (2006) shows that candidates often fail job interviews due to their posture. For instance, hands on hips can appear over-confident or arrogant. Instead, relaxing your arms and letting them hang naturally by your sides makes you appear friendlier.<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "按 Eye Contact / Arms / Standing 分组 → 每组解释含义或风险 → 给出行为建议"
+    },
+    {
+      "id": "2012-T10",
+      "year": 2012,
+      "task": 10,
+      "type": "Article",
+      "purpose": "Editorial",
+      "audience": "School community",
+      "title": "Task 10: Editorial",
+      "question": "<p><strong>Task 10: Editorial<\/strong><\/p>\n<p>Compose an article for Fairfax Secondary School’s newsletter using the information provided in the B2 Data File and your notes. Write around 200 words.<\/p>\n",
+      "sample": "<p>With newcomers arriving in Hong Kong from around the world, local residents should pay more attention to this group to foster social cohesion. Newcomers face practical challenges upon arrival.<\/p>\n<p>In addition to adjusting to the lifestyle in Hong Kong, research indicates they struggle with accessing free medical care (90%), finding housing (88%), enrolling their children in school (83%), and obtaining free legal advice (82%). Filling out school application forms is particularly difficult for parents. Limited proficiency in English, mainly due to Chinese, serves as a barrier. Additionally, 87% of interviewees felt their children missed opportunities to make new friends.<\/p>\n<p>Despite the numerous difficulties and pressures faced by newcomers, community assistance in Hong Kong effectively mitigates these problems.<\/p>\n<p>An article from the Kowloon Herald highlights the efforts of local citizens in helping newcomers. Lawyers Venny Wong and Theresa Lam from Char and Wang Legal Company offer pro bono services through a community-based legal advice scheme. Enrique Ramirez, an estate agent, provides commission-free services to help minorities find homes.<\/p>\n<p>The Hong Kong Tourism Board has created a new MTR map to help newcomers navigate and adjust to city life. Four doctors offer free weekly clinics in Mongkok, and websites provide information about places in Hong Kong for newcomers.<\/p>\n<p>The Cultural Commons, a non-governmental organization, offers various services for newcomers, such as translating formal documents, providing interpreter services, assisting with form filling, child care for working mothers, introducing local sports teams, providing important contact numbers, and offering sightseeing guides for Kowloon and the Outlying Islands.<\/p>\n<p>The organization also runs a local youth club in Sham Shui Po, enabling children to make friends from different places.<\/p>\n<p>The organization is hosting an event called Fun Day in Kowloon Park on April 15th. Activities include a lucky draw and a talk by Lionel Chan, author of “An Immigrant’s Song.” Attendees can meet people from various cultures and purchase Lionel Chan’s new book, available outside major bookstores, to help newcomers integrate into the city.<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "社会议题与立场 → 新来港人士的困难 → 社区及机构支援 → 相关活动"
+    },
+    {
+      "id": "2013-T8",
+      "year": 2013,
+      "task": 8,
+      "type": "Article",
+      "purpose": "Feature",
+      "audience": "Magazine readers",
+      "title": "Task 8: Feature Article",
+      "question": "<p><strong>Task 8: Feature Article<\/strong><\/p>\n<p>Create a brief feature article, approximately 150 words, about the history of travel and tourism in Hong Kong. Use the B2 Data File and your notes as sources of information.<\/p>\n",
+      "sample": "<p><strong>Tourism in Hong Kong Today and in the 1920s<\/strong><\/p>\n<p>Tourism in modern-day Hong Kong is thriving, attracting visitors from around the globe. But what was it like back in the 1920s? We asked the manager of Dragon Hotel to shed some light on this.<\/p>\n<p>In the past, travel and tourism in Hong Kong were vastly different from what we experience today, including modes of transportation, travel habits, and the duration of trips.<\/p>\n<p>In the 1920s, people traveled by ships or trains, as airplanes were not yet available. Dragon Hotel even used “horse and carriage” for transportation, which seems almost unimaginable today!<\/p>\n<p>Back then, only the wealthy and glamorous could afford the luxury of travel, both in terms of expense and time. Journeys were long; it could take six weeks to travel from London to Hong Kong by ship. Dragon Hotel even provided extra rooms for servants who accompanied their masters on these long voyages. Travelers brought numerous outfits for dinner, resulting in a significant amount of luggage. Today, the amount of luggage has decreased, and travel has become more accessible and convenient.<\/p>\n<p>Tourist activities in the past included dancing in hotel ballrooms, where ladies dressed in their finest attire. Interestingly, tourists from North America also came to Hong Kong for tiger hunting in the New Territories during the 1920s. As travel costs have decreased over time, tourism has become a common activity for people from all walks of life. Let’s cherish the present and make the most of our journeys!<\/p>\n",
+      "label": "Lv5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "Let’s cherish the present and make the most of our journeys!"
+      ],
+      "organization": "今昔对比引入 → 交通方式 → 旅行费用、时长及行李 → 旅游活动与变化意义"
+    },
+    {
+      "id": "2013-T9",
+      "year": 2013,
+      "task": 9,
+      "type": "Email",
+      "purpose": "Feedback",
+      "audience": "Contributor",
+      "title": "Task 9: Email to Queenie Lau",
+      "question": "<p><strong>Task 9: Email to Queenie Lau<\/strong><\/p>\n<p>Compose an email to Queenie Lau discussing the article she shared. Use details from the B2 Data File and aim for approximately 120 words in length.<\/p>\n",
+      "sample": "<p><strong>Subject: Revisions for the Article on Plastic Surgery Holidays in Thailand<\/strong><\/p>\n<p>Dear Miss Lau,<\/p>\n<p>Thank you for submitting your article titled “Plastic Surgery Holidays in Thailand.” We have reviewed it and would like to request some changes. First, please create a title for the article that is no longer than 80 characters and include it in your next submission.<\/p>\n<p>Additionally, we ask that you provide 15-20 related images in high-resolution JPG format, ensuring that the sources of the images are stated to address any copyright issues. Our editorial team will select five images from your submissions for publication.<\/p>\n<p>We noticed that the article exceeds our word limit of 900 words, so we kindly ask you to revise it to meet this requirement. Please double-check the spelling of Thai place names and verify the accuracy of the details in the article. The article will be published in our next issue, and the agreed payment for writers is HKD 1000 per page, which includes both text and images used.<\/p>\n<p>Finally, please remember to submit the revised article by the deadline of April 30th. We look forward to receiving your revised submission.<\/p>\n<p>Yours sincerely,<\/p>\n<p>Marty Poon<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "We look forward to receiving your revised submission."
+      ],
+      "organization": "感谢投稿 → 标题与图片要求 → 字数、核对资料及稿酬 → 截止日期"
+    },
+    {
+      "id": "2013-T10",
+      "year": 2013,
+      "task": 10,
+      "type": "Article",
+      "purpose": "Editorial",
+      "audience": "Magazine readers",
+      "title": "Task 10: Editorial",
+      "question": "<p><strong>Task 10: Editorial<\/strong><\/p>\n<p>Compose a 200-word editorial for the magazine by incorporating details from the B2 Data File and your notes.<\/p>\n",
+      "sample": "<p>Tourism has become a global phenomenon, with many people traveling to explore new destinations. In the March issue of our magazine, we received a letter from Kevin Hui, who expressed his concerns about the negative effects of tourism, using the example of a “lost tribe” to illustrate his point. However, it is important to consider whether tourism solely brings negative consequences to countries.<\/p>\n<p>In reality, tourism has numerous positive impacts on countries.<\/p>\n<p>For instance, local residents and tourists can mutually benefit from each other. I once heard about a young man from Turkey named Yusuf who visited the Sauris village and assisted the locals in creating a village webpage. As a result, tourists can access information about the village. Additionally, a kind lady named Mrs. Jessica Glasser visited Sauvi and documented some of the local stories, helping the residents publish them. This demonstrates that both locals and tourists can support one another through tourism, which is a positive outcome. Furthermore, locals can learn new languages from tourists, enhancing their language skills.<\/p>\n<p>Moreover, tourism plays a significant role in preserving local culture. A notable example is the traditional dance from Thailand. In the past, the dance was nearly extinct but has since been revived in hotels to attract tourists. Nowadays, there are competitions and performances of the dance, showcasing how tourism can help maintain cultural heritage.<\/p>\n<p>Tourism also contributes to the development of a country. An increase in tourists leads to more job opportunities for locals, improving their living standards and quality of life. Additionally, the government can use tourism profits to build infrastructure such as better roads and hospitals, further enhancing citizens’ quality of life. This includes access to cleaner water and better healthcare. The revenue generated from tourism can also be allocated to education, providing more funds to educate locals and boosting the country’s productivity.<\/p>\n<p>While there are some negative effects, such as the potential overdependence of locals on tourists and changes to local culture, the positive impacts of tourism are significant.<\/p>\n<p>I believe that as tourists, we can mitigate the negative impacts and turn them into positive ones. So, let’s strive to be encouraging and helpful tourists!<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "引入读者争议 → 提出正面立场 → 居民、文化及经济收益 → 承认负面影响并呼吁"
+    },
+    {
+      "id": "2014-T8",
+      "year": 2014,
+      "task": 8,
+      "type": "Website / Information",
+      "purpose": "Advice",
+      "audience": "School leavers",
+      "title": "Task 8: Information Page",
+      "question": "<p><strong>Task 8: Information Page<\/strong><\/p>\n<blockquote>\n<p><strong>Create an information page using details from the B2 Data File and your notes. Aim for approximately 150 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p><strong>Veterinary Nurse - Caring for Pets<\/strong><\/p>\n<p>This information page provides advice on becoming a veterinary nurse, especially for school leavers.<\/p>\n<p>To begin with, here is an introduction to the job of a veterinary nurse. A veterinary nurse provides care and support for animals when they are sick. Additionally, you will need to perform a series of clinical duties, minor surgical procedures, and dental cleanings.<\/p>\n<p>A veterinary nurse should possess certain professional qualities. Firstly, you must like and be interested in animals. Additionally, you should have good communication skills to interact with different clients and respond to their emails. Furthermore, you need to learn how to handle animals and carry out clinical tasks, such as taking blood from animals.<\/p>\n<p>Regarding the qualifications needed to become a veterinary nurse, you should study designated courses at a university to receive training. These programs include full-time degrees, diplomas, or certificates. You will study communication and participate in internships, either locally or overseas. As for future prospects, you may secure a placement as a veterinary nurse in an animal clinic, such as a horse clinic. If you are unsure about becoming a veterinary nurse, you can start with a diploma course and pursue full-time studies if you are interested.<\/p>\n<p>Being a veterinary nurse is quite a challenging job. Initially, you might feel nervous around animals while you are in training. Moreover, veterinary nursing involves shift work, and you may have to be on call at night. Additionally, you will have to face the difficult scenes of sick animals dying.<\/p>\n<p>Despite the challenges, being a veterinary nurse is a meaningful job. If you are interested, please feel free to find more information on our website!<\/p>\n",
+      "label": "Lv5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "This information page provides advice on becoming a veterinary nurse, especially for school leavers."
+      ],
+      "organization": "介绍职业及对象 → 工作职责 → 所需素质 → 资格与前景 → 挑战 → 进一步了解"
+    },
+    {
+      "id": "2014-T9",
+      "year": 2014,
+      "task": 9,
+      "type": "Speech / Script",
+      "purpose": "Introduction",
+      "audience": "Open-day audience",
+      "title": "Speech at an open day (sample topic)",
+      "question": "<p><strong>Task 9: Email to The Peak Sky Deck<\/strong><\/p>\n<blockquote>\n<p><strong>Compose an email to the manager of The Peak Sky Deck using details from the B2 Data File and your personal notes. Aim for approximately 180 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<h3><strong>Paragraph 1<\/strong><\/h3>\n<p>Ladies and gentlemen, welcome to our open day! Today, we are going to talk about virtual pets. First, let me give a brief background about it.<\/p>\n<h3><strong>Paragraph 2<\/strong><\/h3>\n<p>A virtual pet is a digital tool that mimics the experience of owning a real animal online. As internet access has become more affordable and widespread, the popularity of virtual pets has grown. According to <em>Online Today<\/em> magazine (November 2013), over 26% of users aged 65 and above engage with virtual pets—making them the second-largest user group after young people. So, how do seniors interact with these digital companions?<\/p>\n<h3><strong>Paragraph 3<\/strong><\/h3>\n<p>In Hong Kong, researcher Y’Ev studied how adults aged 60+ use virtual pets. The study found that older users adopt virtual pets for various reasons, such as strengthening bonds with younger family members or dealing with housing restrictions. One woman shared that her virtual pet journey began with her grandson, which brought her joy. Another man mentioned that his building prohibits real pets, so he opted for a virtual one.<\/p>\n<h3><strong>Paragraph 4<\/strong><\/h3>\n<p>In Florida, USA, retirees over 60 said they turned to virtual pets to stay mentally active. They perform everyday tasks with their digital pets and prefer them over online card games. Expert Perry Schmidt noted that some users even create imaginative creatures like the “Draglion,” a mix between a lion and a Komodo dragon—highlighting the excitement these pets bring to older users.<\/p>\n<h3><strong>Paragraph 5<\/strong><\/h3>\n<p>Thanks to modern technology, seniors can now easily navigate the internet and engage in simple online activities. Some elderly users have shared their virtual pet experiences with <em>Elderly News Generation<\/em>. One person runs a virtual bird breeding exchange, while another manages six accounts to sell virtual pets for profit. Isn’t that inventive?<\/p>\n<h3><strong>Paragraph 6<\/strong><\/h3>\n<p>That wraps up my presentation. I hope you’ve gained a better understanding of virtual pets and how they enrich the lives of older adults. Enjoy the rest of the open day, and thank you for your attention!<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "疑似错配",
+      "note": "题目写的是 Peak Sky Deck 电邮，但范文是 virtual pets 的演讲稿；疑似题干错贴（与 2015 T9 重合）。不将二者当成已核验的配对。",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "欢迎听众 → 定义虚拟宠物 → 不同地区研究与使用原因 → 老年人体验 → 感谢（题干错配）"
+    },
+    {
+      "id": "2014-T10",
+      "year": 2014,
+      "task": 10,
+      "type": "Letter",
+      "purpose": "Response to criticism",
+      "audience": "Editor / public",
+      "title": "Task 10: Letter to the editor",
+      "question": "<p><strong>Task 10: Letter to the editor<\/strong><\/p>\n<blockquote>\n<p><strong>Using the B2 Data File and your own notes, write a letter to the editor. You don’t need to include any addresses, and the letter should be approximately 200 words long.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p><strong>Dear Editor,<\/strong><\/p>\n<h3><strong>Paragraph 1<\/strong><\/h3>\n<p>I’m writing in response to Mr. W. Sequeers’ letter criticizing the Kowloon Exotic Pets Hospital. He expressed anger over our alleged support of the exotic pet trade, suggesting that our hospital is profit-driven and unconcerned with the consequences of this industry. As an assistant at the hospital, I’d like to offer our perspective and clarify some misunderstandings.<\/p>\n<h3><strong>Paragraph 2<\/strong><\/h3>\n<p>To begin with, we do not endorse the exotic pet trade. Our team regularly engages in community service across Hong Kong. For instance, we launched “Operation Gar” eight months ago, a volunteer initiative that helps relocate invasive species like alligator gars to Ocean Park. We also host free educational workshops to inform the public about the ecological dangers of releasing non-native species into the wild.<\/p>\n<h3><strong>Paragraph 3<\/strong><\/h3>\n<p>We also run a free adoption program for unwanted exotic pets. This service is entirely non-profit—there are no fees, and we accept all animals without question. Our goal is to ensure that no exotic pet is left without a home, and we care for them until suitable adopters are found.<\/p>\n<h3><strong>Paragraph 4<\/strong><\/h3>\n<p>Our Orphan Program continues to serve the community at no cost. Over the past five years, the number of cases we’ve handled has grown from 20 in 2009 to 120 in 2013. This program provides vital support to pet owners who can no longer care for their exotic animals.<\/p>\n<h3><strong>Paragraph 5<\/strong><\/h3>\n<p>Another part of our work involves inspecting pet shops across Hong Kong for illegal activities related to exotic pets. These operations will continue into the next financial year. Additionally, we organize exhibitions to educate the public, emphasizing that exotic pets pose minimal health risks when properly cared for. We believe education is key to changing public perception.<\/p>\n<h3><strong>Paragraph 6<\/strong><\/h3>\n<p>These are our responses to the concerns raised. We hope this helps clarify our position. If you have further questions, please don’t hesitate to reach out. Thank you for your attention.<\/p>\n<p><strong>Best regards,<\/strong><br />\nJoey Wong<br />\nAssistant, Kowloon Exotic Pets Hospital<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "交代批评及身份 → 志愿与教育活动 → 收养计划 → 免费支援及数据 → 检查与展览 → 澄清立场"
+    },
+    {
+      "id": "2015-T8",
+      "year": 2015,
+      "task": 8,
+      "type": "Email",
+      "purpose": "Business arrangements",
+      "audience": "Supplier",
+      "title": "Task 8: Compose an Email to Ultimatum Products",
+      "question": "<p><strong>Task 8: Compose an Email to Ultimatum Products<\/strong><\/p>\n<p>Draft an email to Ultimatum Products incorporating details from the B2 Data File and your notes. Aim for approximately 120 words.<\/p>\n",
+      "sample": "<p><strong>Subject: Information about the products<\/strong><\/p>\n<p>Dear Ms. Wong,<\/p>\n<p>I am writing on behalf of North Star Artists to discuss the products we need for production in May.<\/p>\n<p>Firstly, we have decided to create four products for Bubblegum’s Asian Tour in May. The designs are as follows:<\/p>\n<p>The first product is temporary tattoos. We understand your company produces safe temporary tattoos that do not cause skin allergies. Please ensure the tattoos are safe and include the Bubblegum name on the Hong Kong flag.<\/p>\n<p>The second product is Bubblegum keychains, which should be made of metal, not plastic.<\/p>\n<p>The third product is Bubblegum soft toy animals. The toys should be in the shape of Teddy bears and pandas, with the Bubblegum logo printed on their bellies.<\/p>\n<p>The last product is Bubblegum T-shirts, which should come in various colors.<\/p>\n<p>In addition to the designs, our manufacturing requirements are as follows: We need at least 20,000 of each item for fans, ready by the first week of May for Bubblegum’s visit to Hong Kong.<\/p>\n<p>Lastly, please provide us with a quote. I look forward to receiving high-quality products from your company. If you have any questions, please contact me for further details.<\/p>\n<p>Yours sincerely,<\/p>\n<p>Starsky Chung<\/p>\n",
+      "label": "Lv5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "I am writing on behalf of North Star Artists to discuss the products we need for production in May."
+      ],
+      "organization": "身份及生产需求 → 四种产品规格 → 数量与交货日期 → 请求报价"
+    },
+    {
+      "id": "2015-T9",
+      "year": 2015,
+      "task": 9,
+      "type": "Email",
+      "purpose": "Request / negotiation",
+      "audience": "Business partner",
+      "title": "Task 9: Compose an Email to The Peak Sky Deck",
+      "question": "<p><strong>Task 9: Compose an Email to The Peak Sky Deck<\/strong><\/p>\n<p>Draft an email to the manager at The Peak Sky Deck, incorporating details from the B2 Data File and your notes. Aim for approximately 180 words.<\/p>\n",
+      "sample": "<p>Dear Ms. Wong,<\/p>\n<p>Thank you for addressing our concerns regarding the filming of our video at The Peak Sky Deck.<\/p>\n<p>Firstly, I would like to explain why we wish to film here. The theme of our music video “Bubblegum” is famous landmarks around the world, including New York and Hong Kong. The Peak Sky Deck is one of Hong Kong’s most iconic landmarks, making it an ideal location for our video.<\/p>\n<p>Additionally, filming at The Peak Sky Deck would benefit both the venue and Hong Kong tourism. Hong Kong’s landmarks are not as well-known as those in New York. By featuring The Peak Sky Deck in our video, we can increase its global recognition. Many tourists from the USA and Europe enjoy visiting landmarks, so this exposure could attract more visitors to Hong Kong, benefiting both The Peak Sky Deck and the local tourism industry.<\/p>\n<p>Regarding your concerns about the filming process, we will address the noise issue by using a small CD player to minimize sound. For security, the filming will be discreet, with no social media posts about the location. We plan to film from midnight, after business hours, and it will take only six hours, ensuring minimal disruption to your operations.<\/p>\n<p>In terms of equipment, we will use a camera crane and lights with stands weighing 60 kg and 45 kg, respectively.<\/p>\n<p>In conclusion, I hope you will grant our request as it will benefit The Peak Sky Deck and Hong Kong tourism. I look forward to working with you. Thank you.<\/p>\n<p>Yours sincerely,<\/p>\n<p>Starsky Chung<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "感谢回复 → 拍摄理由 → 双方收益 → 噪音、安全、时间安排 → 设备 → 请求批准"
+    },
+    {
+      "id": "2015-T10",
+      "year": 2015,
+      "task": 10,
+      "type": "Article",
+      "purpose": "Response to criticism",
+      "audience": "Fans",
+      "title": "Task 10: Compose an Article",
+      "question": "<p><strong>Task 10: Compose an Article<\/strong><\/p>\n<p>Write a brief article about the incident involving Mark Nelson for the Hong Kong fans’ website, using details from the B2 Data File. Aim for approximately 200 words.<\/p>\n",
+      "sample": "<p><strong>Rumors about Mark Nelson being violent<\/strong><\/p>\n<p>A recent article in Gossip Week magazine has sparked widespread attention with the question, “Is Mark Nelson really that violent?” We would like to address the claims made by Gossip Week.<\/p>\n<p>On March 14, Gossip Week published an article titled “Nelson Leaves His Mark on our photographer,” alleging that Mark Nelson, a member of Bubblegum, had pushed photographer Ruari King, who was attempting to take photos of him. King claims that Mark pushed him so hard that his legs are now sore and he is unable to walk.<\/p>\n<p>We would like to clarify that on the day in question, March 13, 2015, Mark was walking near his home and talking on his phone when he noticed a photographer, believed to be Ruari King, approaching him with a flashing camera. The photographer was walking backwards, which is dangerous, and tripped. Mark tried to help him up, but the photographer began shouting and accusing Mark of pushing him. We believe there has been a misunderstanding and that Gossip Week’s claims are not accurate.<\/p>\n<p>Similar incidents have occurred with other celebrities, such as TV actor Bernie Lee and singer Donna Rae. Bernie Lee was disturbed by a photographer during a meal and was hit by the camera, causing him to cancel a photo shoot the next day. Donna Rae was followed late at night, making her feel vulnerable. These incidents highlight that paparazzi claims are not always true, and we hope negative comments can be stopped.<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "引入传闻 → 转述媒体指控 → 澄清真实经过 → 其他案例及立场"
+    },
+    {
+      "id": "2016-T8",
+      "year": 2016,
+      "task": 8,
+      "type": "Email",
+      "purpose": "Response to concerns",
+      "audience": "Artefact owner",
+      "title": "Task 8: Email to Ms. Ip Lai Ping",
+      "question": "<p><strong>Task 8: Email to Ms. Ip Lai Ping<\/strong><\/p>\n<p>Compose an email to Ms. Ip Lai Ping regarding the Chang Yee Tak Plough. Utilize details from the B2 Data File and your notes. Aim for approximately 120 words.<\/p>\n",
+      "sample": "<p><strong>Subject: Re: Chang Yee Tak Plough<\/strong><\/p>\n<p>Dear Ms. Ip,<\/p>\n<p>I am writing in response to your email dated April 1st regarding our museum’s request to borrow the Chang Yee Tak Plough. Thank you for your reply, and I hope to address your concerns with the following information.<\/p>\n<p>We are particularly interested in borrowing the Chang Yee Tak Plough because it is the only wooden and iron plough from the 18th century that remains in perfect condition. Due to its uniqueness, we would like to feature it in one of our exhibitions and photograph it for our new museum posters. We would greatly appreciate your permission to do so. We hope that our visitors can experience what everyday life was like for ordinary people in the past.<\/p>\n<p>To ensure the safety of the plough, our staff will take excellent care of any valuable borrowed items. We will cover the plough to prevent visitors from touching or handling it without permission. In the event of any damage or breakage, insurance will cover any loss during the transport and display of the plough. The insurance details will be confirmed before finalizing transportation arrangements.<\/p>\n<p>Regarding transportation, we guarantee that we will not hire inexperienced individuals or those untrained in handling borrowed items. We will also cover the costs of delivery and return of the item.<\/p>\n<p>We hope this information alleviates your concerns, and our museum sincerely hopes you can grant us permission to borrow the Chang Yee Tak Plough. I apologize for any inconvenience caused and look forward to your reply.<\/p>\n<p>Yours sincerely,<\/p>\n<p>Indy Wong<\/p>\n<p>Museum Assistant Hong Kong Social History Museum<\/p>\n<p>Reid Street<\/p>\n<p>South Point<\/p>\n<p>Hong Kong<\/p>\n",
+      "label": "Lv5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "承接来信 → 借用目的 → 保管及保险 → 运输及费用 → 请求许可"
+    },
+    {
+      "id": "2016-T9",
+      "year": 2016,
+      "task": 9,
+      "type": "Website / Information",
+      "purpose": "Introduction",
+      "audience": "Museum visitors",
+      "title": "Task 9: Introduction to Wang Chung Traditional Farmhouse and Village",
+      "question": "<p><strong>Task 9: Introduction to Wang Chung Traditional Farmhouse and Village<\/strong><\/p>\n<p>Create an introduction for the Wang Chung traditional farmhouse and village to be featured on the museum website. Use details from the B2 Data File and your notes. Aim for approximately 150 words.<\/p>\n",
+      "sample": "<p>Have you ever heard of Wang Chung Traditional Farmhouse and Village? On this website, you will discover more about this fascinating place.<\/p>\n<p>Wang Chung Farmhouse was discovered at the bottom of a reservoir, originally submerged underwater. The reservoir’s water levels were historically low at that time. Sadly, Wang Chung Village disappeared underwater in 1980.<\/p>\n<p>What makes Wang Chung Farmhouse and Village special? The village hosted a Pineapple Festival where farmers offered pineapples to the God of Farming. Additionally, Wang Chung Village was renowned for its pearl rice, considered a luxury even for wealthy families in the past. On weekends, many tourists from the city visited the village to see the “S”-shaped rice fields.<\/p>\n<p>One of the most intriguing stories about Wang Chung Village involves a kitchen cupboard. On August 30, 1983, after Typhoon Ellen, a flood struck the village, causing hundreds of deaths. Miraculously, two young sisters were found alive, clinging to their family’s kitchen cupboard, which floated in the floodwaters. They survived for two days and were eventually reunited with their parents. Strange markings were later found on the left door of the cupboard—prayers to Guanyin, the Goddess of Mercy, crafted by the two girls while waiting to be rescued. Isn’t that remarkable?<\/p>\n<p>If you want to learn more about Wang Chung Village, come visit us someday!<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "Have you ever heard of Wang Chung Traditional Farmhouse and Village?"
+      ],
+      "organization": "问句引入地点 → 发现及历史 → 节庆和特色 → 有趣故事 → 邀请参观"
+    },
+    {
+      "id": "2016-T10",
+      "year": 2016,
+      "task": 10,
+      "type": "Report",
+      "purpose": "Evaluation",
+      "audience": "Museum board",
+      "title": "Task 10: Report to Museum Board",
+      "question": "<p><strong>Task 10: Report to Museum Board<\/strong><\/p>\n<p>Draft the main section of the report to the Museum Board, utilizing information from the B2 Data File. Aim for approximately 200 words.<\/p>\n",
+      "sample": "<p><strong>Problems the Museum Has Been Facing<\/strong><\/p>\n<p>Recently, the museum has received two complaints from our Senior Cleaning Officer and the Chair of the Committee for Hong Kong International Primary Schools. Firstly, regarding school visits, Mr. O’Connor, the Chair of the committee, mentioned that the exhibits are too boring for the average primary school student and suggested adding interactive exhibits for children. Additionally, a girl from Mr. O’Connor’s school fell off a large plastic ox and broke her arm, highlighting the need for more staff to assist teachers during school visits. Another safety concern is the inadequate signage in the museum, which led to a group of teachers and students getting lost in the basement at closing time. An online survey revealed that while the number of signs is sufficient, the letter size is too small and the colors are not eye-catching enough.<\/p>\n<p>Secondly, there have been reports of visitors smoking in the toilets during public holidays. Additionally, the building examination was not conducted, which triggered the fire alarm.<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "按学校访问及公共假期问题分类 → 事实、影响与资料中已有建议（题目只要求报告正文）"
+    },
+    {
+      "id": "2017-T8",
+      "year": 2017,
+      "task": 8,
+      "type": "Summary",
+      "purpose": "Meeting summary",
+      "audience": "Project team",
+      "title": "Task 8: Meeting Summary",
+      "question": "<p><strong>Task 8: Meeting Summary<\/strong><\/p>\n<p>Create a summary of the feedback on the initial concept plan for the Golden Flower Adventure Mall. Use details from the B2 Data File and your notes. Aim for approximately 220 words.<\/p>\n",
+      "sample": "<p><strong>Funding Report for 'Escape to Hong Kong Island'<\/strong><\/p>\n<hr />\n<p>The features recommended to be retained and those suggested for removal are discussed below. The initial concept plan for the Golden Flower Adventure Mall included a castle, a 40-meter-high waterfall, a lake, and some shops and restaurants on the lake. Our staff agreed that the waterfall should be retained from the initial plan. However, the idea of a castle was rejected as it does not fit the jungle theme. Additionally, it is recommended that shops be removed because the sailing ship cannot accommodate both a restaurant and shops.<\/p>\n<p>Apart from the features to be kept or removed, the opinions on how the features should be developed are summarized as follows:<\/p>\n<p>The first suggestion is to include a swimming pool in the main design. We have had success with similar constructions in the past, particularly at the Highland Adventure Centre, where the swimming pool was very popular. Therefore, it is suggested to include a swimming pool.<\/p>\n<p>Another suggestion is to transform the lake from the initial concept into an aquarium. It is also proposed that the swimming pool be placed next to the aquarium with thick glass walls separating them, allowing swimmers to swim alongside sea animals. There are also opinions suggesting placing the swimming pool underwater for added excitement.<\/p>\n<p>In addition to the above suggestions, it is proposed to include ziplines over the swimming pool. The general public could also abseil down the waterfall. Therefore, ziplines could be installed on the sides of the waterfall.<\/p>\n<p>The final suggestion is to shorten the waterfall in the main design. Learning from the mistakes at the Highland Adventure Centre in the UK, it is suggested to reduce the height of the waterfall to 35 meters to prevent the formation of clouds and power fractures, thereby gaining public trust that such incidents will not occur again.<\/p>\n",
+      "label": "Lv5+ 範文",
+      "status": "疑似错配",
+      "note": "范文标题与 2018 T8 相同，正文实际讨论 Golden Flower Adventure Mall，和本题主题一致；保留网页原题头，后续分析时排除错误标题。",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "The features recommended to be retained and those suggested for removal are discussed below."
+      ],
+      "organization": "保留与删除的设计 → 按项目归纳新建议及原因（范文标题错贴）"
+    },
+    {
+      "id": "2017-T9",
+      "year": 2017,
+      "task": 9,
+      "type": "Website / Information",
+      "purpose": "Company profile",
+      "audience": "Website readers",
+      "title": "Task 9: Summary for DPP’s Website",
+      "question": "<p><strong>Task 9: Summary for DPP’s Website<\/strong><\/p>\n<p>Create a summary detailing DPP’s environmental protection efforts in Hong Kong. Use the B2 Data File and your notes as references. Aim for approximately 150 words.<\/p>\n",
+      "sample": "<p>Dragon Peak Properties (DPP) is committed to environmental protection in Hong Kong. We aim to raise public awareness about our efforts and maintain our reputation as an eco-friendly company.<\/p>\n<p>In recent years, DPP has made significant strides. In 2016, we won the first prize for the Greenest Housing Development Awards from the Tai Shing Conservation Institute. Our investment in Green Construction methods has been increasing, making us the top spender in Hong Kong. Beyond construction, we also support global environmental initiatives, such as our recent donation to save the Great Barrier Reef in Australia. We are dedicated to preserving coral reefs for future generations.<\/p>\n<p>We are actively working to protect the orchids and butterflies on Golden Flower Island. The Golden Dragon Tan Butterfly, unique to South China, pollinates the rare Splash of Gold orchids found only on this island. Half of the island is now a designated nature park by the AKSAR Government.<\/p>\n<p>To further protect these species, we will rename part of the island as a nature bank. We will create a vegetation wall to shield the area from noise and light pollution. No roads or vehicles will be allowed, ensuring a safe environment for the butterflies. Pedestrian-only paths will help keep these beautiful creatures safe.<\/p>\n<p>DPP is dedicated to environmental protection. We hope for your continued support in our efforts to safeguard the environment and support Dragon Peak Properties.<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "公司环保使命 → 既有成就 → 物种保护 → 未来保护措施 → 呼吁支持"
+    },
+    {
+      "id": "2017-T10",
+      "year": 2017,
+      "task": 10,
+      "type": "Letter",
+      "purpose": "Invitation",
+      "audience": "Guest of honour",
+      "title": "Task 10: Invitation Letter for Guest of Honour",
+      "question": "<p><strong>Task 10: Invitation Letter for Guest of Honour<\/strong><\/p>\n<p>Compose a letter inviting the guest of honour to the Opening Ceremony of the Golden Flower Adventure Mall. Use the B2 Data File for reference. The letter should be around 100 words and does not need to include an address.<\/p>\n",
+      "sample": "<p>Dear Miss Tse,<\/p>\n<p>I am writing on behalf of Dragon Peak Properties to invite you to be our guest of honour at the Opening Ceremony of the Golden Flower Adventure Mall. We would be delighted if you could participate in the following activities.<\/p>\n<p>Firstly, we would like you to inaugurate the new pool by being the first to swim in it. We know you are an avid swimmer and have competed in high-profile international meets during your high school years. We believe you are the perfect choice for this special occasion. Additionally, as someone who enjoys marine life, you will appreciate that the pool is adjacent to the aquarium, offering you a unique experience.<\/p>\n<p>We are also aware of your dedication to marine conservation as the spokesperson for Save Hong Kong Coral Communities. In recognition of your efforts, we would like to donate $100,000 to a charity of your choice if you accept our invitation. We hope this contribution will support your ongoing work to protect the sea.<\/p>\n<p>We would be honoured to have you as our guest of honour at the Opening Ceremony. Please let us know your decision at your earliest convenience.<\/p>\n<p>Yours sincerely,<\/p>\n<p>Gehry Zhang<\/p>\n<p>Dragon Peak Properties<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "I am writing on behalf of Dragon Peak Properties to invite you to be our guest of honour at the Opening Ceremony of the Golden Flower Adventure Mall."
+      ],
+      "organization": "正式邀请 → 游泳活动与受邀者背景 → 慈善捐款安排 → 请求回复"
+    },
+    {
+      "id": "2018-T8",
+      "year": 2018,
+      "task": 8,
+      "type": "Report",
+      "purpose": "Evaluation",
+      "audience": "Management",
+      "title": "Task 8: Financial Report",
+      "question": "<p><strong>Task 8: Financial Report<\/strong><\/p>\n<p>Prepare a financial report on the “Escape to Hong Kong Island” project for the upcoming company meeting. Utilize data from the B2 Data File and your personal notes. Aim for approximately 220 words.<\/p>\n",
+      "sample": "<p><strong>Funding Report for 'Escape to Hong Kong Island'<\/strong><\/p>\n<p>As we approach the funding stage for our game “Escape to Hong Kong Island,” we need to decide on our preferred funding method. In our last meeting, we identified two options: Gamezstart and the Acorn Grant. Below, I will outline the advantages and disadvantages of each option.<\/p>\n<p>Firstly, Gamezstart, a prominent game fundraising platform, allows game designers to promote their games on its website. Being global and online, it enables us to attract investors worldwide. We can set a target amount for game production, offering us flexibility. Additionally, we can send copies to investors as they contribute, allowing continuous development.<\/p>\n<p>However, Gamezstart is also used by large, well-known companies to advertise their latest products. If they advertise simultaneously, our project might get overshadowed. Another drawback is the high international shipping costs, which could significantly reduce our funds. Moreover, fundraising results can be unpredictable, sometimes exceeding expectations, but other times falling short, making it a risky option.<\/p>\n<p>On the other hand, the Acorn Grant is a competition for young entrepreneurs, sponsored by Melaka Bank since 2010. Winning this grant provides a one-time award of HKD 250,000. The winner also receives financial advice and advertising support from the bank’s advisors, with progressive assistance over a year.<\/p>\n<p>The downside is that only the competition winner receives the promised rewards and support. Last year, there was only one winner out of 287 applicants, making it an all-or-nothing choice. Additionally, renowned game designer Eric Park has noted that such grants often aim for complete control over the companies they support, which may not align with our preference for independence.<\/p>\n<p>This concludes the funding report for “Escape to Hong Kong Island” regarding Gamezstart and the Acorn Grant. Thank you.<\/p>\n",
+      "label": "Lv5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "说明两种融资方案 → 方案一利弊 → 方案二利弊 → 结束（未选定方案）"
+    },
+    {
+      "id": "2018-T9",
+      "year": 2018,
+      "task": 9,
+      "type": "Email",
+      "purpose": "Request / negotiation",
+      "audience": "Business partner",
+      "title": "Task 9: Email",
+      "question": "<p><strong>Task 9: Email<\/strong><\/p>\n<p>Compose an email to Crossroads Game Café using details from the B2 Data File. Aim for approximately 120 words.<\/p>\n",
+      "sample": "<p>Dear Jacky,<\/p>\n<p>On behalf of Griffin Workshop, we would like to express our gratitude to Crossroads Game Café for your attention and response. We are writing to provide follow-up details regarding our table booking.<\/p>\n<p>Firstly, we have decided to hold the event on May 2nd (Wednesday) from 6 pm to 9 pm, with an expected attendance of 32 guests. Therefore, we are booking the entire venue.<\/p>\n<p>We are also excited to confirm that Eric Park, the renowned game designer from California, will be our special guest for the event.<\/p>\n<p>Additionally, we appreciate your offer to help send emails about the event to your regular customers. We would indeed like to take you up on this offer.<\/p>\n<p>We have decided not to offer any prizes for the event to avoid taking up too much time and causing overcrowding.<\/p>\n<p>Furthermore, we will be covering the costs of the event, so the gamers themselves will not be charged.<\/p>\n<p>The cost of organizing an event for 32 guests at $440 per person seems a bit high to us. Since we are booking the entire venue (and hopefully filling it), could you kindly offer us a 50% discount? If not, perhaps a 40% discount would be possible?<\/p>\n<p>These are all the decisions and requests regarding the event. If you have any further questions, please feel free to contact us. We look forward to collaborating with you and await your reply. Thank you for your effort and attention.<\/p>\n<p>Yours sincerely,<\/p>\n<p>Sammy Tong<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "承接订位 → 时间人数、嘉宾 → 宣传、奖品与费用 → 协商折扣 → 等待回复"
+    },
+    {
+      "id": "2018-T10",
+      "year": 2018,
+      "task": 10,
+      "type": "Email",
+      "purpose": "Feedback",
+      "audience": "Designer",
+      "title": "Task 10: Email",
+      "question": "<p><strong>Task 10: Email<\/strong><\/p>\n<p>Compose an email to Ryan Au providing feedback on his artwork samples, using details from the B2 Data File and your notes. Aim for approximately 150 words.<\/p>\n",
+      "sample": "<p>Dear Ryan,<\/p>\n<p>Thank you very much for the hard work and sincerity you have put into creating the artwork samples. We have gathered various comments from staff, parents, and strangers through questionnaires, and here is some feedback for you to consider.<\/p>\n<p>Firstly, the response from our genre testers was generally positive regarding the map artwork. However, while the colors are highly appealing to 12-15 year olds, they may seem inappropriate to parents, leading to mixed opinions. Additionally, many found the text on the map difficult to read, so adjusting the color might help.<\/p>\n<p>Regarding the concerns from parents, we have a suggestion from renowned game designer Eric Park. He advises that game graphics should avoid being too explicit, adult, or intense, as this can unsettle parents and complicate the game’s messaging. Our staff noted that the zombie portrait artwork contains too much blood. Perhaps the art style could be made more toned-down and family-friendly to avoid complaints from parents.<\/p>\n<p>For the readability of the text on the map, our staff suggested that the red color might be an issue. Making the color a bit darker could improve contrast and readability.<\/p>\n<p>These are the comments from our testers and staff. Your work truly shines for our zombie game, but we would like to remind you that the amendments need to be completed by April 27th (Friday). It would be less troublesome for both you and us if everything is in place on time, so it may be better to start as soon as possible.<\/p>\n<p>Once again, we express our heartfelt gratitude for your effort and dedication to the project. If you have any further questions or requests, please contact us via email. We look forward to seeing your masterpiece!<\/p>\n<p>Yours sincerely,<\/p>\n<p>Sammy Tong<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "认可努力 → 测试者与家长反馈 → 修改建议 → 截止日期 → 感谢"
+    },
+    {
+      "id": "2019-T8",
+      "year": 2019,
+      "task": 8,
+      "type": "Report",
+      "purpose": "Evaluation",
+      "audience": "Internal readers",
+      "title": "Task 8: Brighthouse Cinema Report",
+      "question": "<p><strong>Task 8: Brighthouse Cinema Report<\/strong><\/p>\n<p>Compose a report on Brighthouse Cinema utilizing details from the B2 Data File and your notes. Aim for approximately 180 words.<\/p>\n",
+      "sample": "<ul>\n<li><h3><strong>Information<\/strong><\/h3>\n<\/li>\n<li><h3><strong>Facilities in Brighthouse Cinema<\/strong><\/h3>\n<\/li>\n<li><h3><strong>Disadvantages of Brighthouse Cinema<\/strong><\/h3>\n<\/li>\n<li><h3><strong>Conclusion<\/strong><\/h3>\n<\/li>\n<\/ul>\n",
+      "label": "Lv5+ 範文",
+      "status": "正文缺失",
+      "note": "上传 HTML 仅有四个小标题，未包含范文正文。",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "仅存标题：资料 → 设施 → 缺点 → 结论；正文不可核实"
+    },
+    {
+      "id": "2019-T9",
+      "year": 2019,
+      "task": 9,
+      "type": "Website / Information",
+      "purpose": "Introduction",
+      "audience": "Festival audience",
+      "title": "Task 9: Programme Text",
+      "question": "<p><strong>Task 9: Programme Text<\/strong><\/p>\n<p>Compose a brief description for ‘The Electronic Durian’ to be featured on the Visual Media Festival programme page. Utilize details from the B2 Data File and aim for approximately 120 words.<\/p>\n",
+      "sample": "<p>Sammi is the protagonist of this film. The story begins with her first day at a new job in a corporation, an exciting moment for her. The audience can share in her joy through a 360-degree virtual reality experience, seeing everything around them.<\/p>\n<p>Rebecca Chin stars as Sammi, who leads a normal life until she removes the lenses provided by the corporation, which deceive employees. Once she sees the real world, not the corporation’s illusion, she encounters numerous challenges. Director Isabel Luna highlights the ‘metal noodles scene’ as the most standout and fun to shoot, contrasting with the film’s beginning and adding humor.<\/p>\n<p>The corporation’s lenses create an ideal world for employees, reflecting the theme of real-world corporations manipulating perceptions. Despite criticism, the film’s theme is a wake-up call, offering both laughter and insight into today’s world.<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "故事开端与 VR 体验 → 主角、演员及情节冲突 → 电影主题与意义"
+    },
+    {
+      "id": "2019-T10",
+      "year": 2019,
+      "task": 10,
+      "type": "Speech / Script",
+      "purpose": "Introduction",
+      "audience": "Discussion audience",
+      "title": "Task 10: Introductory speech",
+      "question": "<p><strong>Task 10: Introductory speech<\/strong><\/p>\n<p>Prepare an introductory speech for a discussion on the current state of cinema. Use details from the B2 Data File and your notes. Aim for approximately 200 words.<\/p>\n",
+      "sample": "<p><strong>Greeting<\/strong><\/p>\n<p>Good Evening Ladies and Gentlemen,<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "正文缺失",
+      "note": "上传 HTML 仅有 Greeting 和一句称呼，未包含其余范文正文。",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "仅存问候语；其余结构不可核实"
+    },
+    {
+      "id": "2020-T8",
+      "year": 2020,
+      "task": 8,
+      "type": "Speech / Script",
+      "purpose": "Activity briefing",
+      "audience": "Children",
+      "title": "Task 8 Introductory Video Script",
+      "question": "<p><strong>Task 8 Introductory Video Script<\/strong><\/p>\n<blockquote>\n<p><strong>Create a script for the Planet Tarkov Problem-Solving Activity introductory video using the information from the B2 Data File and your notes. Aim for approximately 150 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p>Good morning, little astronauts! While welcoming you on board, I have some unfortunate news. Our spaceship has just crashed on Tarkov! Oh no! My head hurts! Are you all okay? Phew! I’m glad to hear you’re fine. Now, we need to survive for a year until we can be rescued. However, this won’t be easy. Let me tell you more about this planet, Tarkov.<\/p>\n<p>One of the biggest concerns about staying here on Tarkov is the weather. While the average temperature in spring and autumn is around 25°C, similar to November in Hong Kong, summer and winter are much more extreme. In summer, the temperature skyrockets so much that the ocean boils! A huge amount of steam will form and can kill you instantly! How terrifying! Worse still, in winter, the temperature plummets so much that the ocean freezes solid! This is beyond our imagination. So, you can’t just bring more shorts and T-shirts for Tarkov’s summer, right?<\/p>\n<p>Now that you have some basic information about Tarkov, you will have group discussions in groups of five. Find your friends and figure out how we can survive here and endure the unbearable extreme seasons together. You will have one hour to solve this thorny problem, then another hour for the groups to present their solutions to each other. Are you ready? Three, two, one, off you go!<\/p>\n",
+      "label": "17/18 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "Good morning, little astronauts!"
+      ],
+      "organization": "角色扮演式开场 → 介绍生存难题及天气 → 分组、时限、展示要求 → 号召开始"
+    },
+    {
+      "id": "2020-T9",
+      "year": 2020,
+      "task": 9,
+      "type": "Report",
+      "purpose": "Incident",
+      "audience": "Internal readers",
+      "title": "Task 9 Incident Report",
+      "question": "<p><strong>Task 9 Incident Report<\/strong><\/p>\n<blockquote>\n<p><strong>Using details from the B2 Data File, write a report describing the incident that occurred on the M.A.T. Keep the report to approximately 150 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<h3><strong>1.1 Introduction<\/strong><\/h3>\n<p>The aim of the report is to reflect on the recent incident occurred on the M.A.T and to provide necessary suggestions on how the experience on the M.A.T could be improved so as to guarantee that no more incidents would take place.<\/p>\n<h3><strong>1.2 Details of the Incident<\/strong><\/h3>\n<p>According to the standard medical examination form, the incident happened as follows. Ms. Lin, the girl involved in the incident, arrived at the medical office at 10:15 am seeking medical advice as she claimed to suffer from a severe headache after being stuck in the M.A.T for about 30 seconds, being held upside down. The doctor, Dr. Yang, called her parents and sent her to Waglan Memorial Hospital out of precautionary concerns. It was reflected that Ms. Lin did not have any health issues after various checkings.<\/p>\n<h3><strong>1.3 Explanations for the Incident<\/strong><\/h3>\n<p>Mr. Scotty Wong, the engineer, was consulted after the incident on 26 March and his assessment was as follows. It was found that motor failure was caused by a storm. Some branches of the trees fell and led to micro cracks in the roof where tiny droplets of water dipped into the M.A.T and eventually resulted in motor failure.<\/p>\n<h3><strong>1.4 Recommendations<\/strong><\/h3>\n<p>It is suggested that the micro cracks on the roof be sealed with a silicon sealant and, as a preventive measure, the branches of the trees above the M.A.T building be cut.<\/p>\n",
+      "label": "Lv 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "The aim of the report is to reflect on the recent incident occurred on the M.A.T and to provide necessary suggestions on how the experience on the M.A.T could be improved so as to guarantee that no more incidents would take place."
+      ],
+      "organization": "报告目的 → 事件经过及医疗处理 → 工程调查原因 → 对应预防措施"
+    },
+    {
+      "id": "2020-T10",
+      "year": 2020,
+      "task": 10,
+      "type": "Email",
+      "purpose": "Refusal",
+      "audience": "Foundation",
+      "title": "Task 10 Email Reply",
+      "question": "<p><strong>Task 10 Email Reply<\/strong><\/p>\n<blockquote>\n<p><strong>Compose a reply email to the Locae Foundation using the information provided in the B2 Data File and your personal notes. The email should be approximately 200 words long.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<h3><strong>Subject: Re: Request to Borrow the Space Capsule<\/strong><\/h3>\n<p>Dear Ms. Leung,<\/p>\n<p>I am writing on behalf of Star Ped in response to your kind request to borrow our Space Capsule. Firstly, we would like to express our deepest admiration for the work your organization. However, we are very sorry to inform you that we are unable to approve your request due to several concerns regarding the capsule’s condition.<\/p>\n<p>There are certain problems with feasibility of the movement of our space capsule. After some assessments by our engineers, it was found that the bottom part of the capsule shows signs of stress fractures. Additionally, the original supplier went out of business in 2008, making it extremely difficult to replace any parts if damaged.<\/p>\n<p>However, we would still like to help out. We would soon be hosting an Open Day on 25th April which corresponds to the available dates you have mentioned in your request. Children participated will be able to meet Trillian Choi, the sixth female Asian astronaut to go into space and we would offer your participants a VIP experience which then get to meet and have lunch with our special guest. Also, your participants would be offered exclusive access to the Space Capsule.<\/p>\n<p>We look forward to seeing your reply and we apologize for any inconvenience caused.<\/p>\n<p>Yours truly,<br />\nNica Wong<br />\nStar Ped<\/p>\n",
+      "label": "Lv 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "感谢请求并拒绝 → 设备与零件限制 → 开放日替代体验 → 期待回复及道歉"
+    },
+    {
+      "id": "2021-T8",
+      "year": 2021,
+      "task": 8,
+      "type": "Email",
+      "purpose": "Refusal",
+      "audience": "Charity",
+      "title": "Email about Volunteer Ball Kids",
+      "question": "<p><strong>Task 8 Email to charity about Volunteer Ball Kids<\/strong><\/p>\n<blockquote>\n<p><strong>Compose an email to Alfred Roi in the PR Department, incorporating details from the B2 Data File and your notes. Aim for approximately 150 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p><strong>Subject: Refusal to request for Volunteer Ball Kids<\/strong><\/p>\n<p>Dear Mr. Gilbert,<\/p>\n<p>Thank you for your request regarding the provision of volunteer ball kids. I am writing on behalf of Events Horizon to inform you that, unfortunately, we are unable to accept your request for the Victoria Cup (scheduled from September 27 to October 3, 2021).<\/p>\n<p>Firstly, we are seeking volunteer ball kids who are fluent in both English and Cantonese. However, among the children you proposed, only a few speak English, and very few are fluent in Cantonese. Secondly, for safety reasons, all volunteer ball kids must be at least 11 years old. We understand that the refugee children at your centre are typically under 10 years old, as they move on to other charities after that age. Therefore, they do not meet our age requirement.<\/p>\n<p>Despite this, we truly appreciate your commitment to supporting refugee children. Events Horizon would like to offer 50 complimentary tickets so that the staff and children of your charity can enjoy the opportunity to watch the Victoria Cup matches. In addition, Laura Teranova, a young tennis star, would like to donate HKD 500,000 to Refugee Sanctuary to support the construction of a gym. The only condition is that part of the gym be named the Laura Teranova Gym in recognition of her contribution.<\/p>\n<p>We hope these gestures will be meaningful to your organization. Once again, we apologize for not being able to fulfill your original request. If you have any further enquiries, please feel free to contact me.<\/p>\n<p>Yours sincerely,<br />\n<strong>Nico Lin<\/strong><br />\nEvents Horizon<\/p>\n",
+      "label": "Lv 5+ 範文",
+      "status": "疑似错配",
+      "note": "题头和范文指向 Volunteer Ball Kids，但题干文字与 2021 T10 相同，且收件人不一致；疑似题干错贴。",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "感谢并拒绝 → 语言、年龄要求 → 门票与捐款替代支持 → 善意收尾（题干疑似错配）"
+    },
+    {
+      "id": "2021-T9",
+      "year": 2021,
+      "task": 9,
+      "type": "Letter",
+      "purpose": "Response to criticism",
+      "audience": "Editor / public",
+      "title": "Task 9 Letter to the editor of the Hong Kong Press & Journal",
+      "question": "<p><strong>Task 9 Letter to the editor of the Hong Kong Press &amp; Journal<\/strong><\/p>\n<blockquote>\n<p><strong>Using the B2 Data File and your notes, compose a letter to the editor of the Hong Kong Press &amp; Journal. You do not need to include the date or address, and the letter should be approximately 180 words long.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p><strong>Dear Editor,<\/strong><\/p>\n<p>I am writing in response to the letter written by Ms. Geeta Singh on 24th April 2021 regarding her complaint about the “To Victoria” ticketing arrangement.<\/p>\n<p>Firstly, regarding the ticketing problems, Ms. Geeta Singh mentioned that the majority of seats were reserved for corporate sponsors and guests, which she felt was unfair. However, in reality, only 10% of the tickets were allocated to corporate sponsors. Most of the tickets were available to the general public. I hope this helps to clear some of your doubts.<\/p>\n<p>Additionally, you mentioned that many of the corporate sponsor seats were left empty as the guests did not show up. We understand your concern. This year, we introduced a new policy: corporate sponsor ticket holders will lose their seats if they do not arrive within 15 minutes of the start of play. A fan zone has been set up in Victoria Park. If the seats are confirmed to be unoccupied, fans will be given ticket numbers. Our staff will track any seats that are not claimed and release them to fans with lost ticket numbers once the seats are confirmed to be vacant.<\/p>\n<p>Secondly, Ms. Geeta Singh also mentioned that real fans could not get tickets, while those who did were not genuine tennis enthusiasts. In response, we will give priority to real fans to ensure they have better access to tickets.<\/p>\n<p>Thirdly, Ms. Geeta expressed concern about misconduct, such as people talking during matches and distracting the players. To address this issue, we have decided that any fans who break the rules will be removed from the venue to ensure the audience can enjoy the matches without any disturbances.<\/p>\n<p>We hope this letter helps to address some of Ms. Geeta Singh’s and other audience members’ concerns. We are doing our best to offer you a full experience of exciting tennis matches.<\/p>\n<p><strong>Best regards,<\/strong><br />\nNico Lin<br />\nEvents Horizon<\/p>\n",
+      "label": "Lv 5+ 範文",
+      "status": "有正文",
+      "note": "范文前另有重复的网页标题“2021 DSE English Paper 3 Task 9 題目”，作为网页标签而非范文内容去除。",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "回应读者来信 → 票务比例与空座措施 → 真正球迷优先 → 观赛纪律 → 表达希望"
+    },
+    {
+      "id": "2021-T10",
+      "year": 2021,
+      "task": 10,
+      "type": "Email",
+      "purpose": "Feedback",
+      "audience": "Colleague",
+      "title": "Email to PR Department",
+      "question": "<p><strong>Email to PR Department<\/strong><\/p>\n<blockquote>\n<p><strong>Compose an email to Alfred Roi in the PR Department, incorporating details from the B2 Data File and your notes. Aim for approximately 150 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p><strong>Subject: Request for the Victoria Cup Poster to be redesigned<\/strong><\/p>\n<p>Dear Alfred,<\/p>\n<p>I regret to inform you that our promotional poster for the Victoria Cup has faced significant criticism and needs to be revised. While there are many tasteful and conventional options, none seem to be effective for sales. We must strike a delicate balance and stand out.<\/p>\n<p>The current design has caused our sponsor, Sportlite, to consider withdrawing their urgent sponsorship. They made it clear that they signed player Lara Tannoy solely for this poster, but it features Suzie Gilmour, who is only ranked 10th worldwide. Additionally, Sportlite requested an action photo of this player, but she appears bored.<\/p>\n<p>Moreover, the poster shows Suzie Gilmour posing like a high-fashion model instead of playing tennis, which fails to represent Sportlite’s vision. If this design is used internationally, Sportlite would find it unsuitable due to their conservative stance.<\/p>\n<p>We’ve been informed that if we don’t present a new design within two weeks, Sportlite will withdraw. Additionally, there is criticism that to genuinely promote women’s tennis, we should emphasize the player’s skills and achievements rather than their appearance. Singer Summer Li criticized the slogan “look like a woman, play like a woman, play like a man,” as it pressures women to conform to narrow beauty standards and implies that the highest achievement for a woman is to be like a man. The poster has been deemed inappropriate by 88% of voters in an online poll.<\/p>\n<p>I hope you understand that the current design is harming our company’s image and that a redesign is necessary to avoid future public backlash and the loss of Sportlite sponsorship.<\/p>\n<p>Yours sincerely,<\/p>\n<p>Nico Lin<\/p>\n",
+      "label": "16/17 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "告知海报需修改 → 赞助商要求与形象问题 → 截止及设计方向 → 强调修改必要性"
+    },
+    {
+      "id": "2022-T8",
+      "year": 2022,
+      "task": 8,
+      "type": "Website / Information",
+      "purpose": "Company profile",
+      "audience": "Website readers",
+      "title": "Task 8 Company History for Website",
+      "question": "<p><strong>Task 8 Company History for Website<\/strong><\/p>\n<blockquote>\n<p><strong>Create a brief company history for Shiny Diamond Lighting Ltd to be featured on its website, using details from the B2 Data File and your notes. The write-up should be about 150 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p>Being rescued from the Manaslu mountain, Ms. Fong was inspired by the incident in which she sprained her ankle. She decided to start her own company to make neon lights. Shiny Diamond Lighting is named after her sketch of the icy peak in the sun, drawn in the helicopter on the way to the hospital.<\/p>\n<p>In order to make her dream a reality, Ms. Fong started training under Rick Lai, a neon master in Asia, in 1980. After 6 months, she officially established our company in 1981.<\/p>\n<p>Time flies, and our company has had much growth. Not only did our profit increase from 7 million in 1990 to 214 million in 2022, but we also became Asia’s second-largest lighting company in 2022. The number of staff also increased from 14 in 1990 to 65 in 2022. We also had the pleasure of receiving the Neon Award in 2021.<\/p>\n<p>It is hoped that the inspiring story of Shiny Diamond Lighting continues with the support of our customers.<\/p>\n",
+      "label": "Lv 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "创立缘由 → 培训与成立 → 盈利、规模及发展 → 愿景与支持"
+    },
+    {
+      "id": "2022-T9",
+      "year": 2022,
+      "task": 9,
+      "type": "Email",
+      "purpose": "Response to concerns",
+      "audience": "Residents",
+      "title": "Compose an email addressing the Wan Yuen Estate Residents’ Association, utilizing details from the B2 Data File. Aim for approximately 170 words.",
+      "question": "<blockquote>\n<p><strong>Compose an email addressing the Wan Yuen Estate Residents’ Association, utilizing details from the B2 Data File. Aim for approximately 170 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p>To: Mr. Chan Kat Yi, Eric,<\/p>\n<p>Subject: Re: Concerns over Fortune Phoenix Towers Lighting Display<\/p>\n<p>Dear Mr. Chan,<\/p>\n<p>Thank you for reaching out to us. I am writing in response to your concerns regarding the outdoor lighting display on Fortune Phoenix Towers. Regarding your concern about the display being too bright at night, please rest assured that we understand your worries about light pollution. Our company follows the law that requires outdoor lighting displays to be dimmed by 11 pm according to the emission guidelines set by the Environmental Protection Department. We strictly adhere to the Light Pollution Prevention in Outdoor Lighting Displays, ensuring that the light emitted from our display does not exceed levels that interfere with human sleep. We deeply care about the residents living near our lighting display.<\/p>\n<p>Regarding your concern about the safety of the rotating cube on top of the towers, we understand your worries about the incident at North Dragon Gardens rooftop in 2015. The incident, which happened on 21st March 2015, involved a display installed by our company that broke off and crushed a car. It was confirmed by an independent investigation team that the incident was brought about by poor maintenance. However, the original installation by our company had passed all safety checks. Furthermore, please rest assured that, to prevent similar situations, our company has worked closely with each building’s management since the incident. We are deeply concerned about your safety.<\/p>\n<p>We hope that our reply can dispel your worries about the Fortune Phoenix Towers display. Please be assured that we care deeply about the residents’ concerns as an ethical company. Should you have further inquiries, I would be more than happy to provide you with additional information.<\/p>\n<p>Yours sincerely,<\/p>\n<p>Nico Lin<\/p>\n<p>Shiny Diamond Lighting Ltd.<\/p>\n",
+      "label": "16/17 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "Thank you for reaching out to us."
+      ],
+      "organization": "承接疑虑 → 光污染及合规 → 安全事故及预防措施 → 重申责任、邀请查询"
+    },
+    {
+      "id": "2022-T10",
+      "year": 2022,
+      "task": 10,
+      "type": "Speech / Script",
+      "purpose": "Introduction",
+      "audience": "Museum audience",
+      "title": "Task 10 Speech for Art Museum Opening",
+      "question": "<p><strong>Task 10 Speech for Art Museum Opening<\/strong><\/p>\n<blockquote>\n<p><strong>Finish writing the speech using the details from the B2 Data File and your notes. The opening section has already been provided. Aim for a total of around 180 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p>To begin with, the public’s eyes are caught by 3D projection technology. Despite the fact that it has yet to exist as shown in science fiction movies, our company has launched products such as The Breeze, which carries a blade-like light and produces remarkable rotating 3D visuals. Another product is the Wall of Water, which appears exactly like a 3D projection onto a wall of water. Isn’t it exciting to hear?<\/p>\n<p>Moving on from 3D projection, drone displays are considered an alternative. However, there are concerns over the use of drones, as they require good weather conditions and complicated programming. In addition, thousands of drones are needed to perform, making it possible to overstep the mark.<\/p>\n<p>Last but not least, I would like to discuss the lasting appeal of neon lights. Just as stated in our customer survey, the warm glow of neon lights is truly romantic when compared to new lighting displays such as LEDs. Moreover, when we talk about the craft of neon lights, it comes from the heart of the stars. Isn’t it beautiful?<\/p>\n<p>I hope you all enjoy the future of lighting displays. It is for sure that neon lights will continue to be our company’s focus. Thank you very much.<\/p>\n",
+      "label": "Lv 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "Thank you very much."
+      ],
+      "organization": "接续已提供开头 → 3D 投影 → 无人机的限制 → 霓虹灯吸引力 → 感谢"
+    },
+    {
+      "id": "2023-T8",
+      "year": 2023,
+      "task": 8,
+      "type": "Website / Information",
+      "purpose": "Response to criticism",
+      "audience": "Website viewers",
+      "title": "Task 8 Website announcement",
+      "question": "<p><strong>Task 8 Website announcement<\/strong><\/p>\n<blockquote>\n<p><strong>Write a promotional announcement for the Teen NetChefTV website in support of William Puddle, using the information from the B2 Data File and your notes. The announcement should be approximately 200 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p>This announcement is made to address issues that happened in our latest video featured on Teen Netthet TV’s “Test Kitchen,” which aired on 17th April 2013 (Monday). The video starred our chef, William Puddle. We are here to explain the mistakes made in the video and clarify the misunderstandings viewers may have had.<\/p>\n<p>To start off, as shown in the video, Puddle appears in the kitchen while he is cutting onions, with the sink visibly filling up behind him. At one point, Puddle even slips into the mess as he reaches for the tap. He then has to clean up the flood, as seen in a screenshot from the viral video. We would like to clarify that Puddle made this mistake because he switched from an automatic tap to a manual one. Forgetting that it would not turn off by itself, Puddle accidentally flooded the kitchen. We apologize for causing such an incident in the video.<\/p>\n<p>Apart from that, viewers are also very concerned about the food safety issues shown. The video shows Puddle slicing other ingredients without washing his hands after chopping raw chicken. Viewers were shocked by this safety mistake and irresponsible behavior. However, we would like to clarify that Puddle did make sure to clean everything properly, but he had edited the video because it was too long. Unfortunately, he accidentally cut out the parts where he cleaned up. We are deeply sorry for misleading younger fans due to the oversight in the video.<\/p>\n<p>The video also shows Puddle wiping his face with a tea towel—the same one he used to dry the raw chicken. We are here to clarify that the tea towel he used was definitely clean. Puddle owns many tea towels of the same type and has demonstrated all 150 of them in a previous kitchen tour video. Therefore, claims that Puddle did not follow kitchen safety rules are not valid.<\/p>\n<p>Another concern raised by viewers is that Puddle appears to be crying in the video, with his eyes watering. Some claimed that he should not be allowed near dangerous cooking appliances and sharp knives if he cannot control his emotions. It is clarified that Puddle was not upset or crying emotionally—his eyes were watering because he was cutting onions at that moment.<\/p>\n<p>We hope the above clarifications help explain the misunderstandings viewers may have had about the content of the video. We apologize again for all the confusion caused. Thank you for your understanding.<\/p>\n",
+      "label": "Lv 5+ 範文",
+      "status": "有正文",
+      "note": "范文出现 2013 年日期等疑似转录问题；照录，不擅自修订。",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "公告目的 → 漏水、食品卫生、毛巾、流泪等逐项澄清 → 道歉与感谢"
+    },
+    {
+      "id": "2023-T9",
+      "year": 2023,
+      "task": 9,
+      "type": "Email",
+      "purpose": "Notification",
+      "audience": "Staff",
+      "title": "Task 9 Staff training email",
+      "question": "<p><strong>Task 9 Staff training email<\/strong><\/p>\n<blockquote>\n<p><strong>Compose an email to notify all staff members about upcoming training courses, using details from the B2 Data File and your notes. The email should be around 150 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p><strong>Subject: Re: Training Courses for Staff Members<\/strong><\/p>\n<p>I would like to virtue all of you that you are required to attend three training courses aimed at improving the overall quality of our team. These courses are Advanced Fire Safety, The Chef’s Special, and Be Your Best.<\/p>\n<p>For the course Advanced Fire Safety, it is provided by Panatove Solutions. It will guide you in developing a fire safety plan and highlight the key considerations when training fire marshals. You will also learn how to maintain important emergency routes that could be vital for survival. It is hoped that through this course, you will gain a higher awareness of fire safety.<\/p>\n<p>The Chef’s Special course is offered by Grill Gung. Each course features five hours of Zoom sessions with certified social media influencers and focuses on food safety. Titled “Food Safety!!”, it covers everything from the test kitchen to the plate. You will learn how to avoid cross-contamination and understand the importance of safe cooking temperatures. This is a very informative course, and all instructors are approved by HAB. It promises to be both educational and fun.<\/p>\n<p>The Be Your Best course is provided by PR Provisions. You will be taught the importance of crystal-clear communication—saying what you mean and meaning what you say. After completing this course, you will be able to present yourself confidently in front of the camera. Your efforts in this training will help us produce improved videos. You will also learn how to behave professionally, be punctual, and speak in ways that do not offend others.<\/p>\n<p>All training will count as credit towards your Annual Review, which will look great during appraisals. An extra day off work will be granted to the first ten people who complete all three courses.<\/p>\n<p>I hope you all enjoy the courses.<\/p>\n<p>Yours faithfully,<br />\nMulin<br />\nAssistant, Teen NetChef TV<\/p>\n",
+      "label": "Lv 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "说明必修课程 → 逐项介绍供应商、内容及收益 → 考核与奖励 → 祝愿"
+    },
+    {
+      "id": "2023-T10",
+      "year": 2023,
+      "task": 10,
+      "type": "Advertisement",
+      "purpose": "Promotion",
+      "audience": "Potential viewers",
+      "title": "Task 10 Video Script",
+      "question": "<p><strong>Task 10 Video Script<\/strong><\/p>\n<blockquote>\n<p><strong>Create a brief script to advertise the new streaming series “Viewer’s Choice.” Utilize the details provided in the B2 Data File alongside your notes. Aim for a length of approximately 120 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p>Want to cook but without a guide! Teen Net Chef TV proudly presents our latest cookery show – <strong>Viewer’s Choice!<\/strong> Let’s take a look and fascinate you with our special feature on how <strong>Viewer’s Choice<\/strong> can engage you.<\/p>\n<p>It’ll definitely be a groundbreaking program in the market, as it will be the first-ever interactive cooking TV show which is live! Here we introduce our regular star chef: William Puddle! He’ll be serving you mouth-watering food guides. Joining him on the show is the Queen of Cooking – Mary Steward. With Mary as the co-star alongside Puddle, it’ll definitely be an amazing moment for everyone to watch!<\/p>\n<p>Stay tuned for our first episode airing soon. The episode is entitled “Fruit Pie.” Let’s see how you can make a savory fruit pie by following along with your favorite chefs!<\/p>\n<p>Wait, there’s more! You can decide what to cook on the show! All you have to do is vote for free through the Teen Net Chef app and enjoy watching your chosen dish being made by Puddle on your TV screen. Intriguing, right?<\/p>\n<p>After the dish has been made, the big prize is waiting for you! One of our lucky viewers will receive a message saying, “You’ve won!” and the prize – the finished dish – will be delivered by the food delivery company Flympton using a drone, straight to your door! Aren’t you excited? Keep up and wait for <strong>Viewer’s Choice<\/strong> to be on air.<\/p>\n",
+      "label": "16/17 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "宣传新节目 → 明星厨师与首集 → 投票互动 → 奖品与送达方式 → 鼓励观看"
+    },
+    {
+      "id": "2024-T8",
+      "year": 2024,
+      "task": 8,
+      "type": "Report",
+      "purpose": "Incident",
+      "audience": "Internal readers",
+      "title": "Task 8 Incident Report",
+      "question": "<p><strong>Task 8 Incident Report<\/strong><\/p>\n<blockquote>\n<p><strong>Compose an incident report regarding the catamaran accident, utilizing details from the B2 Data File and your notes. Aim for approximately 140 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<ul>\n<li><strong>Background Information<\/strong><\/li>\n<li><strong>Findings<\/strong><\/li>\n<li><strong>Conclusions<\/strong><\/li>\n<\/ul>\n",
+      "label": "16/17 範文",
+      "status": "正文缺失",
+      "note": "上传 HTML 仅有三个小标题，未包含范文正文。",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "仅存标题：背景 → 调查发现 → 结论；正文不可核实"
+    },
+    {
+      "id": "2024-T9",
+      "year": 2024,
+      "task": 9,
+      "type": "Email",
+      "purpose": "Apology",
+      "audience": "Customers",
+      "title": "Task 9 Follow-up email",
+      "question": "<p><strong>Task 9 Follow-up email<\/strong><\/p>\n<blockquote>\n<p><strong>Compose a follow-up email to the individuals who were scheduled to attend the cancelled cruise, using details from the B2 Data File and your personal notes. Aim for approximately 180 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p><strong>Subject: Cancellation of the Sydney Whale Watching Cruise<\/strong><\/p>\n<p>Dear Customers,<\/p>\n<p>Our company, World City Travel, would like to sincerely apologize for the cancellation of the Sydney Whale Watching Cruise. Due to unexpected changes in weather, the catamaran used for the expedition was involved in an accident, and as a result, we have no choice but to cancel the cruise. However, we would like to offer compensation to all our treasured customers affected by this cancellation.<\/p>\n<p>First and foremost, a full refund will be provided to all customers who booked the Sydney Whale Watching Cruise. In addition, we are offering a complimentary cruise during this migration season to those affected. The World City Travel Cruise will be free of charge, and available booking dates include Weeks 1 and 2 of May, and Weeks 1 to 4 of both June and July. Furthermore, for cruises in June and July, we will be increasing the duration by 50% as part of the compensation.<\/p>\n<p>Moreover, as a gesture of goodwill, a lifetime membership with World City Travel will be gifted to all participants who booked the Sydney Whale Watching Cruise. This membership includes a 30% discount on all future tours.<\/p>\n<p>As a company that values our customers deeply, we hope this compensation package helps make up for the sudden cancellation. We are truly sorry for the inconvenience caused and appreciate your understanding.<\/p>\n<p>Best regards,<br />\n<strong>Nico Lin<\/strong><br />\nSecretary to the Manager, World City Travel<\/p>\n",
+      "label": "Lv 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "organization": "道歉及事故原因 → 全额退款及免费游船 → 会员权益 → 再次致歉"
+    },
+    {
+      "id": "2024-T10",
+      "year": 2024,
+      "task": 10,
+      "type": "Advertisement",
+      "purpose": "Promotion",
+      "audience": "Potential customers",
+      "title": "Task 10 Script for YouTube Advertisement",
+      "question": "<p><strong>Task 10 Script for YouTube Advertisement<\/strong><\/p>\n<blockquote>\n<p><strong>Create a promotional script for a YouTube ad highlighting the new Adventure Fishing Tour, using details from the B2 Data File and your notes. The script should be approximately 180 words.<\/strong><\/p>\n<\/blockquote>\n",
+      "sample": "<p><strong>Have you ever imagined what it’s like to experience a fishing tour?<\/strong> Well, look no further than the <strong>Adventure Fishing Tour<\/strong> by World City Travel. This tour includes everything you could ask for—from free buffet lunches to brand-new luxury yachts. We guarantee you’ll have the best, most exciting fishing experience ever. The tour officially begins on <strong>6th December<\/strong>.<\/p>\n<p>Did we mention we upgraded our yachts just for this tour? The <strong>079X<\/strong> will be used—this beauty boasts a top speed of 65 knots and even features a built-in spa! Known as the “supercar of the sea,” it promises an enhanced customer experience like no other.<\/p>\n<p>Moreover, with our tour package, you’ll enjoy a <strong>free buffet lunch<\/strong> provided by <strong>iSea Caterers<\/strong>. This buffet showcases the finest seafood, including tuna, scallops, and lobsters, leaving you amazed at how delicious their food truly is.<\/p>\n<p>To make things even more exciting, we’ve added <strong>additional stops<\/strong> for our guests. We’ll be visiting <strong>white sand beaches<\/strong>, and the special part? You’ll get to <strong>catch shellfish<\/strong>! There’s no doubt this will be a thrilling experience. Please note, there will be a <strong>break on Christmas Day<\/strong>.<\/p>\n<p>During the tour, you’ll hear <strong>live commentary<\/strong> from none other than <strong>Dr. David Atkinson<\/strong>, a world-renowned biologist famous for starring in wildlife documentaries such as <em>The Life of Whales<\/em>. We’re proud to have him on board. And that’s not all—you’ll receive a <strong>free photo print<\/strong> of aquatic mammals in the wild, along with a <strong>lifetime membership<\/strong> to World City Travel.<\/p>\n<p>Are you excited for the tour ahead? <strong>Pre-booking starts from 15th November to 27th January<\/strong>. Don’t forget to mark your calendars—we can’t wait to have you on board. <strong>See you then!<\/strong><\/p>\n",
+      "label": "Lv 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "Have you ever imagined what it’s like to experience a fishing tour?",
+        "Don’t forget to mark your calendars—we can’t wait to have you on board."
+      ],
+      "organization": "问句引出新旅行团 → 游艇、餐饮、停靠点 → 专家及赠品 → 预订日期与号召"
+    },
+    {
+      "id": "2025-T8",
+      "year": 2025,
+      "task": 8,
+      "type": "Article",
+      "purpose": "Promotion",
+      "audience": "Students",
+      "title": "Task 8 Article",
+      "question": "<p><strong>Task 8 Article<\/strong><\/p>\n<blockquote>\n<h4><strong>Using the details from the B2 Data File and your own notes, write a 180-word article for the school magazine that promotes Wellness Month.<\/strong><\/h4>\n<\/blockquote>\n",
+      "sample": "<p><strong>The 2025 Wellness Month<\/strong><\/p>\n<p>How was Wellness Month last year? The 2025 Wellness Month will start in July and will be held in the afternoon in our main hall. Read on to learn more about the upcoming events!<\/p>\n<p>Our theme for this Wellness Month is <strong>“Relax and Recover.”<\/strong> Guess what? You can join the <strong>Crafting Session<\/strong>, where you can make arts and crafts from Asian countries and be creative! This event is especially relevant for all of you.<\/p>\n<p>Moving on: <strong>Yoga and Meditation Sessions!<\/strong> You can improve your focus and attention span by joining this event. There will be a special surprise as two famous instructors are invited—no spoilers for now!<\/p>\n<p>The last event is the <strong>Wellness Fair<\/strong>. You can join interactive booths that make this event more interesting. You can also get exercise advice and self-care resources. How useful is that?<\/p>\n<p>You may wonder about student feedback on the 2024 Wellness Month. Some of our students loved the events as it was a chance to unwind and allowed them to feel more prepared for next year’s studies. Some were impressed by the wide variety of meaningful activities, which were very useful! What’s more? They loved the chance to let their creativity run loose and pick up a few healthy habits. Some students listened to a talk given by the Form 6 students about doing exercise and loved hearing their advice!<\/p>\n<p><strong>What are you waiting for? Come and join our events in the 2025 Wellness Month! See you!<\/strong><\/p>\n",
+      "label": "17/19 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "Read on to learn more about the upcoming events!"
+      ],
+      "organization": "引入活动 → 三项活动及各自收益 → 去年反馈 → 邀请参加"
+    },
+    {
+      "id": "2025-T9",
+      "year": 2025,
+      "task": 9,
+      "type": "Proposal",
+      "purpose": "Event planning",
+      "audience": "School decision-makers",
+      "title": "Task 9 Proposal",
+      "question": "<p><strong>Task 9 Proposal<\/strong><\/p>\n<blockquote>\n<h4><strong>Create a 150-word proposal for a new event to be included in Wellness Month, using details from the B2 Data File.<\/strong><\/h4>\n<\/blockquote>\n",
+      "sample": "<h3><strong>Proposal for a New Wellness Month Event<\/strong><\/h3>\n<h4>1. Introduction<\/h4>\n<p>It has been decided that Wellness Month 2023 will include a new event to benefit students by enhancing their physical well-being. The new event is called <strong>“Sports Day at the Beach!”<\/strong> Considering the transport situation, it will take place at Cafeteria Beach this year. Both the reasons and the included sports will be discussed in this proposal.<\/p>\n<h4>2. Reasons for Proposing “Sports Day at the Beach”<\/h4>\n<p>“Sports Day at the Beach” aims to expose students to different cultures and give them the opportunity to spend some quality time outdoors. Another goal is to encourage students to exercise and stay active through two physically challenging sports.<\/p>\n<h4>3. Included Sports and Their Basic Information<\/h4>\n<h5><strong>3.1. Sepak Takraw<\/strong><\/h5>\n<p>Sepak Takraw originated in Southeast Asia and is gaining popularity recently. It is a type of volleyball played with the feet, head, chest, and knees—without using hands. It is not hard to learn; therefore, students would find it easy to start playing.<\/p>\n<h5><strong>3.2. Kabaddi<\/strong><\/h5>\n<p>Originating from India, players in this game try to tag others while holding their breath. It is designed to keep players on the move, which aligns with our purpose. In addition, beginners can pick up this sport quickly.<\/p>\n<h4>4. Reasons for Including the Two Sports<\/h4>\n<p>Both Sepak Takraw and Kabaddi are enjoyable for beginners since they are physically challenging yet easy to learn. Also, they are sports most students have not tried before. Most importantly, they are not water sports.<\/p>\n<h4>5. Conclusion<\/h4>\n<p>Both the aims and sports have been explained in the aforementioned paragraphs. It is sincerely hoped that this proposal will be carefully considered. Together, we believe we can enhance students’ well-being.<\/p>\n",
+      "label": "Lv 5+ 範文",
+      "status": "有正文",
+      "note": "范文出现 Wellness Month 2023 字样，疑似原文或转录年份错误；照录。",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "It is sincerely hoped that this proposal will be carefully considered."
+      ],
+      "organization": "项目与地点 → 活动目标 → 两项运动介绍 → 选择理由 → 请求考虑"
+    },
+    {
+      "id": "2025-T10",
+      "year": 2025,
+      "task": 10,
+      "type": "Letter",
+      "purpose": "Invitation",
+      "audience": "Parents",
+      "title": "Task 10 Letter",
+      "question": "<p><strong>Task 10 Letter<\/strong><\/p>\n<blockquote>\n<h4><strong>Write a 160-word letter inviting parents to volunteer at Wellness Month events, using details from the B2 Data File and your own notes.”<\/strong><\/h4>\n<\/blockquote>\n",
+      "sample": "<h3><strong>Dear Parents,<\/strong><\/h3>\n<p>We are delighted to inform you that Wellness Month 2025 is coming soon! Your children are expected to join this event to improve their physical well-being. However, without your support, we believe we cannot maximize the benefits of these activities. I am writing to provide detailed information about volunteering for the event, and it is sincerely hoped that you will consider becoming a volunteer after reading this letter.<\/p>\n<p>To begin with, there are numerous benefits to being a volunteer. You will get to know your children and their teachers better. Studies have shown the profound impact of parents being involved in their child’s school life. At school, students usually interact only with teachers, but when parents join, they can engage with other adults, creating a relaxed atmosphere during events. This helps reduce anxiety and depression. After the introduction of the Parental Support Policy, school performance improved significantly. So, if you want to build a stronger bond with your child, make sure to sign up! Volunteering also gives you the opportunity to meet everyone in the school, which can be surprisingly fun.<\/p>\n<p>You will be asked to attend a brief session before volunteering. During the event, you may help administer activities such as taking attendance and assisting students when needed.<\/p>\n<p>If you are interested in becoming a volunteer, please sign up through the school application.<\/p>\n<p>All in all, volunteering benefits not only you but also your children. We look forward to seeing you at Wellness Month soon!<\/p>\n<p><strong>Yours faithfully,<\/strong><br />\nNico Lin<br />\nNico Lin<br />\nPresident of the Healthy Living Club<\/p>\n",
+      "label": "Lv 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/dse-english-paper-3-範文/",
+      "examples": [
+        "We are delighted to inform you that Wellness Month 2025 is coming soon!"
+      ],
+      "organization": "说明邀请及家长价值 → 志愿服务收益 → 培训及职责 → 报名 → 期待参与"
+    },
+    {
+      "id": "2026-T8",
+      "year": 2026,
+      "task": 8,
+      "type": "Speech / Script",
+      "purpose": "Introduction",
+      "audience": "Video viewers",
+      "title": "Task 8 Script",
+      "question": "<p><strong>Task 8 Script<\/strong><\/p>\n<blockquote>\n<h4>Write a video script introducing AIBookPioneer<\/h4>\n<\/blockquote>\n",
+      "sample": "<p>Good day, everyone! I’m here today to talk about the new and upcoming viral sensation — AIBookPioneer! What is it? You may be wondering.<\/p>\n<p>To be frank, it is a new AI and virtual reality tool used to enhance one’s reading experience. This book explorer tool will be a part of the library’s new FutureAI Centre. It will have access to around 500 books in English, Chinese and Korean for readers to choose from.<\/p>\n<p>Now, the million dollar question everyone is thinking, “What do we get to experience?” Besides from the numerous books to select from, users are also offered historically and geographically accurate 3D worlds. Most importantly, you get to do it all from the comforts of a seat. How fun! For the duration of this immersive experience, readers must remain in their seats.<\/p>\n<p>As with new untested technology, many have concerns about this new tool of ours. I must say, “There’s nothing to be scared of – it’s a marvel!” Concerning the glitching problems of various other book explorer tools, I am happy to say that AIBookPioneer won’t have such problems. The people at Teckniti Consultants have developed a ground-breaking, never before seen technology, the DickensTech, which have solved this problem. So, everything should run seamlessly. Also, biometric data will be recorded to make sure children don’t access unsuitable and unappropriate reading materials. We’ve got you covered on that one, worried parents!<\/p>\n<p>Thanks for tuning in and listening to my rumblings about this great technology! Please come over and check it out! I promise it’s fun and educational at the same time! Thanks again and goodbye!<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/2026-dse-english-paper-3-sample/",
+      "organization": "问句引入 AI 工具 → 定义与资源 → 沉浸体验及规则 → 技术及儿童安全疑虑 → 邀请体验"
+    },
+    {
+      "id": "2026-T9",
+      "year": 2026,
+      "task": 9,
+      "type": "Report",
+      "purpose": "Incident",
+      "audience": "Library management",
+      "title": "Task 9 Report",
+      "question": "<p><strong>Task 9 Report<\/strong><\/p>\n<blockquote>\n<h4>Write a report about a moth infestation<\/h4>\n<\/blockquote>\n",
+      "sample": "<h4><strong>Report on the moth problem in the library<\/strong><\/h4>\n<h4><strong>Introduction<\/strong><\/h4>\n<p>This report is written to evaluate the moth problem in the library, including how this happened, information about the current situation and recommendations.<\/p>\n<h4><strong>How this happened<\/strong><\/h4>\n<p>Moths were discovered last month on the floor and carpet, and it is reported that a moth ran onto the reader’s hand. People witnessed moths have reported the situation to the intern librarians but they did not take actions. A video titled ‘Victoria Harbour Library: Moth Scandal’ has gone viral on social media. The interns who were supposed to be keeping an eye on the comments had not done so as revealed by the Completed Duties Log.<\/p>\n<h4><strong>Current situation<\/strong><\/h4>\n<p>It is reported that moths have done a bit of damage to the carpet in the far corner of the Adults Section and the Adults Section is the only affected area. Powerful Pest Controllers would need time to check the specimens they took and consider the best way forward.<\/p>\n<h4><strong>Recommendations<\/strong><\/h4>\n<p>It is recommended that a talk to staff on common pests could be given so that they would know what signs to look out for. Also, it is suggested that professionals would be needed to do a deep and proper clean for the whole place for at least 48 hours, and the library needs to be closed as a considerable amount of noise would be caused by the team of professionals. Moreover, the whole section of carpet in the far corner of the Adults Section should be replaced by a new one.<\/p>\n<h4><strong>Conclusion<\/strong><\/h4>\n<p>The aforementioned suggestions are deemed practical and feasible to tackle the moth problem and equip our staff with useful knowledge to cope with future reoccurance of similar situations.<\/p>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/2026-dse-english-paper-3-sample/",
+      "examples": [
+        "This report is written to evaluate the moth problem in the library, including how this happened, information about the current situation and recommendations."
+      ],
+      "organization": "报告范围 → 事件经过与未处理问题 → 现况 → 清洁、培训及更换地毯 → 结论"
+    },
+    {
+      "id": "2026-T10",
+      "year": 2026,
+      "task": 10,
+      "type": "Proposal",
+      "purpose": "Event planning",
+      "audience": "Project decision-makers",
+      "title": "Task 10 Proposal",
+      "question": "<p><strong>Task 10 Proposal<\/strong><\/p>\n<blockquote>\n<h4>Write a proposal for a People Library event for a Community Ties Project<\/h4>\n<\/blockquote>\n",
+      "sample": "<h4><strong>Proposal for the LCSD Community Ties Project<\/strong><\/h4>\n<p>Knowing the importance of being heard in a community, the Victoria Harbour Library wishes to propose the People Library for this year’s project. It will not only have great impacts on the community by strengthening its bonds, but it will also be a great way to increase visitor numbers for the library.<\/p>\n<p>To begin with, a People Library is not exactly a stationary library, but a group of storytellers all from a marginalized group or a group normal people don’t think of or speak about. What is the problem? They don’t have a voice in our community. In the People Library, other people can get to hear the stories of these discriminated groups and ask question about their lives or stories.<\/p>\n<p>Following with the above, the People Library started with a group of empathetic Aussies. In the early 2000s, Australia has received a lot of refugees not with fanfare, but with cold, distant and unwelcome stares. To tackle people’s prejudices, Tom Yengi, one of the founders of People Library, decided to invite said refugees and give people a chance to hear their lives. This had the intended aim of letting people know more of each other to prevent prejudice from arising.<\/p>\n<p>Most importantly, it impacts those involved heavily in a good way. A homeless man from Bangkok joined the People Library and was able to change his life around, starting to volunteer to serve food at the homeless centre. Why? It is all because of being heard for the first time in his life. Also, it seems the People Library is a success from a report from Japan. Around 91% of participants said they are willing to attend again while 82% have claimed they have become more empathetic people after listening to the indigenous groups’ stories.<\/p>\n<p>In conclusion, the People Library is a great way to put the community in a new less discriminating path while also allowing a rise in visitors to the library.<\/p>\n<h4>Date: 25 April 2026<\/h4>\n",
+      "label": "Lvl 5+ 範文",
+      "status": "有正文",
+      "note": "",
+      "source": "https://dsetreasure.com/2026-dse-english-paper-3-sample/",
+      "examples": [
+        "Knowing the importance of being heard in a community, the Victoria Harbour Library wishes to propose the People Library for this year’s project."
+      ],
+      "organization": "建议及社区目标 → People Library 形式 → 起源及解决偏见 → 案例与调查数据 → 预期收益"
+    }
+  ],
+  "templates": {
+    "Email": [
+      {
+        "title": "Subject & greeting",
+        "what": "用主题点明事项，按收件人身份选择称呼。",
+        "examples": [
+          {
+            "text": "Subject: Re: [subject]\nDear [name],",
+            "source": "Pattern"
+          },
+          {
+            "text": "Subject: Re: Chang Yee Tak Plough",
+            "source": "2016 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Paragraph 1 · Purpose",
+        "what": "承接来信或交代身份，直接说明来意。",
+        "examples": [
+          {
+            "text": "I am writing on behalf of [organisation] to [purpose].",
+            "source": "Pattern"
+          },
+          {
+            "text": "I am writing on behalf of North Star Artists to discuss the products we need for production in May.",
+            "source": "2015 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body · Response & details",
+        "what": "按对方关切或任务要求逐项说明事实、理由与安排。",
+        "examples": [
+          {
+            "text": "Regarding your concern about [issue], [response].",
+            "source": "Pattern"
+          },
+          {
+            "text": "We would greatly appreciate your permission to do so.",
+            "source": "2016 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Closing · Next step",
+        "what": "提出下一步行动、回复期限或致谢，并礼貌署名。",
+        "examples": [
+          {
+            "text": "We look forward to [receiving your reply / working with you].",
+            "source": "Pattern"
+          },
+          {
+            "text": "We look forward to receiving your revised submission.",
+            "source": "2013 · T9"
+          }
+        ]
+      }
+    ],
+    "Advertisement": [
+      {
+        "title": "Opening · Hook",
+        "what": "用问句或读者需求吸引注意并引出宣传对象。",
+        "examples": [
+          {
+            "text": "Have you ever imagined what it’s like to [experience]? Well, look no further than [product/event].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Have you ever imagined what it’s like to experience a fishing tour?",
+            "source": "2024 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Body · Features → benefits",
+        "what": "逐项介绍特色，再用 you 强调读者将获得什么。",
+        "examples": [
+          {
+            "text": "With [offer], you’ll enjoy [benefit]. And that’s not all!",
+            "source": "Pattern"
+          },
+          {
+            "text": "Moreover, with our tour package, you’ll enjoy a free buffet lunch provided by iSea Caterers .",
+            "source": "2024 · T10"
+          },
+          {
+            "text": "Wait, there’s more!",
+            "source": "2023 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Practical information",
+        "what": "将日期、参与方式及限制融入宣传内容。",
+        "examples": [
+          {
+            "text": "All you have to do is [action].",
+            "source": "Pattern"
+          },
+          {
+            "text": "All you have to do is vote for free through the Teen Net Chef app and enjoy watching your chosen dish being made by Puddle on your TV screen.",
+            "source": "2023 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Call to action",
+        "what": "用祈使句或问句鼓励预订、观看或参与。",
+        "examples": [
+          {
+            "text": "Don’t forget to [action] – we can’t wait to see you!",
+            "source": "Pattern"
+          },
+          {
+            "text": "Don’t forget to mark your calendars—we can’t wait to have you on board.",
+            "source": "2024 · T10"
+          }
+        ]
+      }
+    ],
+    "Report": [
+      {
+        "title": "Title & introduction",
+        "what": "明确报告目的与范围，若题目只要求正文则直接进入指定部分。",
+        "examples": [
+          {
+            "text": "This report aims to examine [issue] and [purpose].",
+            "source": "Pattern"
+          },
+          {
+            "text": "This report is written to evaluate the moth problem in the library, including how this happened, information about the current situation and recommendations.",
+            "source": "2026 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body · Findings",
+        "what": "按事件、问题或方案分类，用可核实的事实与数据支撑。",
+        "examples": [
+          {
+            "text": "According to [source], [finding].",
+            "source": "Pattern"
+          },
+          {
+            "text": "According to the standard medical examination form, the incident happened as follows.",
+            "source": "2020 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body · Analysis / recommendations",
+        "what": "根据任务分析原因或利弊，需要时提出对应措施。",
+        "examples": [
+          {
+            "text": "It is suggested that [measure] so that [benefit].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Another drawback is the high international shipping costs, which could significantly reduce our funds.",
+            "source": "2018 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Conclusion",
+        "what": "仅在题目要求时归纳结论或建议，不补写未获授权的决定。",
+        "examples": [
+          {
+            "text": "The above findings suggest that [conclusion].",
+            "source": "Pattern"
+          },
+          {
+            "text": "The aforementioned suggestions are deemed practical and feasible to tackle the moth problem",
+            "source": "2026 · T9"
+          }
+        ]
+      }
+    ],
+    "Proposal": [
+      {
+        "title": "Introduction · Proposal & aims",
+        "what": "交代项目背景、建议内容及希望实现的目标。",
+        "examples": [
+          {
+            "text": "[Organisation] wishes to propose [initiative] for [project].",
+            "source": "Pattern"
+          },
+          {
+            "text": "the Victoria Harbour Library wishes to propose the People Library for this year’s project.",
+            "source": "2026 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Body 1 · What & how",
+        "what": "介绍活动形式、参与方式及必要安排。",
+        "examples": [
+          {
+            "text": "The proposed [activity] involves [details].",
+            "source": "Pattern"
+          },
+          {
+            "text": "It is a type of volleyball played with the feet, head, chest, and knees—without using hands.",
+            "source": "2025 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body 2 · Why this proposal",
+        "what": "把每项活动与目标连接，并用调查、案例或条件证明价值。",
+        "examples": [
+          {
+            "text": "Another goal is to [aim]. [Activity] aligns with this aim because [reason].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Another goal is to encourage students to exercise and stay active through two physically challenging sports.",
+            "source": "2025 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Conclusion · Expected impact",
+        "what": "总结预期收益，礼貌请求考虑或审批。",
+        "examples": [
+          {
+            "text": "It is sincerely hoped that this proposal will be carefully considered.",
+            "source": "Pattern"
+          },
+          {
+            "text": "Together, we believe we can enhance students’ well-being.",
+            "source": "2025 · T9"
+          }
+        ]
+      }
+    ],
+    "Article": [
+      {
+        "title": "Title & opening",
+        "what": "用切题标题、问题或立场引出文章主题。",
+        "examples": [
+          {
+            "text": "Have you ever wondered [question]? Read on to learn more.",
+            "source": "Pattern"
+          },
+          {
+            "text": "But what was it like back in the 1920s?",
+            "source": "2013 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body · Main ideas",
+        "what": "按主题或论点组织资料，用例证和解释连接信息。",
+        "examples": [
+          {
+            "text": "Another important aspect is [point]. For instance, [evidence].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Moreover, tourism plays a significant role in preserving local culture.",
+            "source": "2013 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Takeaway",
+        "what": "按文章目的总结立场、给出启示或鼓励行动。",
+        "examples": [
+          {
+            "text": "Let’s [action] and make the most of [opportunity].",
+            "source": "Pattern"
+          },
+          {
+            "text": "What are you waiting for? Come and join our events in the 2025 Wellness Month!",
+            "source": "2025 · T8"
+          }
+        ]
+      }
+    ],
+    "Speech / Script": [
+      {
+        "title": "Opening · Engage",
+        "what": "自然称呼听众、引入主题，已有开头则直接接续。",
+        "examples": [
+          {
+            "text": "Good [morning/evening], everyone! Today, we are going to talk about [topic].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Ladies and gentlemen, welcome to our open day!",
+            "source": "2014 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body · Explain & connect",
+        "what": "按要点介绍内容，穿插问句、口语过渡和听众能理解的例子。",
+        "examples": [
+          {
+            "text": "Moving on from [point], let’s take a look at [next point].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Last but not least, I would like to discuss the lasting appeal of neon lights.",
+            "source": "2022 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Thank / invite",
+        "what": "根据目的总结、布置行动或感谢听众。",
+        "examples": [
+          {
+            "text": "I hope you’ve gained a better understanding of [topic]. Thank you for your attention!",
+            "source": "Pattern"
+          },
+          {
+            "text": "Please come over and check it out!",
+            "source": "2026 · T8"
+          }
+        ]
+      }
+    ],
+    "Letter": [
+      {
+        "title": "Greeting & purpose",
+        "what": "按收件人身份称呼，说明写信缘由。",
+        "examples": [
+          {
+            "text": "Dear [recipient],\nI am writing on behalf of [organisation] to [purpose].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Dear Miss Tse,",
+            "source": "2017 · T10"
+          },
+          {
+            "text": "Dear Editor,",
+            "source": "2021 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body · Reader-focused information",
+        "what": "按目的说明邀请价值、具体安排或争议回应。",
+        "examples": [
+          {
+            "text": "We would be delighted if you could [action].",
+            "source": "Pattern"
+          },
+          {
+            "text": "In response, we will give priority to real fans to ensure they have better access to",
+            "source": "2021 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Closing & sign-off",
+        "what": "按任务提出行动或重申立场，选择合适的署名。",
+        "examples": [
+          {
+            "text": "Please let us know your decision at your earliest convenience.",
+            "source": "Pattern"
+          },
+          {
+            "text": "We would be honoured to have you as our guest of honour at the Opening Ceremony.",
+            "source": "2017 · T10"
+          }
+        ]
+      }
+    ],
+    "Website / Information": [
+      {
+        "title": "Heading & opening",
+        "what": "按页面目的引入主题，让读者迅速知道能获得什么信息。",
+        "examples": [
+          {
+            "text": "On this website, you will discover more about [topic].",
+            "source": "Pattern"
+          },
+          {
+            "text": "On this website, you will discover more about this fascinating place.",
+            "source": "2016 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body · Information groups",
+        "what": "按读者需要分组，可用小标题、时间顺序或问答。",
+        "examples": [
+          {
+            "text": "Regarding [topic], [explanation/advice].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Regarding the qualifications needed to become a veterinary nurse, you should study designated courses at a university to receive training.",
+            "source": "2014 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Reader action / takeaway",
+        "what": "按功能提供下一步行动或结束语，不强加宣传句。",
+        "examples": [
+          {
+            "text": "If you are interested, please feel free to [action].",
+            "source": "Pattern"
+          },
+          {
+            "text": "If you want to learn more about Wang Chung Village, come visit us someday!",
+            "source": "2016 · T9"
+          }
+        ]
+      }
+    ],
+    "Summary": [
+      {
+        "title": "Opening · Scope",
+        "what": "说明需要归纳的意见类别，不增加自己的判断。",
+        "examples": [
+          {
+            "text": "The features recommended to be retained and those suggested for removal are discussed below.",
+            "source": "Pattern"
+          },
+          {
+            "text": "The features recommended to be retained and those suggested for removal are discussed below.",
+            "source": "2017 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body 1 · Retain / remove",
+        "what": "把保留、删除的项目与对应理由归在一起。",
+        "examples": [
+          {
+            "text": "[Group] agreed that [item] should be retained. However, [other item] was rejected because [reason].",
+            "source": "Pattern"
+          },
+          {
+            "text": "However, the idea of a castle was rejected as it does not fit the jungle theme.",
+            "source": "2017 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body 2 · Development suggestions",
+        "what": "再按项目归纳新建议与依据，区分建议和决定。",
+        "examples": [
+          {
+            "text": "It is proposed that [suggestion] in order to [purpose].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Another suggestion is to transform the lake from the initial concept into an aquarium.",
+            "source": "2017 · T8"
+          }
+        ]
+      }
+    ]
+  },
+  "variants": {
+    "Email|Apology": [
+      {
+        "title": "Paragraph 1 · Apology & reason",
+        "what": "先为具体变更道歉，简述原因并承诺处理。",
+        "examples": [
+          {
+            "text": "We sincerely apologise for [issue]. Due to [reason], we have no choice but to [action].",
+            "source": "Pattern"
+          },
+          {
+            "text": "However, we would like to offer compensation to all our treasured customers affected by this cancellation.",
+            "source": "2024 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body 1 · Remedy",
+        "what": "优先说明退款或替代安排，列清适用条件与日期。",
+        "examples": [
+          {
+            "text": "A full refund will be provided to [affected customers].",
+            "source": "Pattern"
+          },
+          {
+            "text": "First and foremost, a full refund will be provided to all customers who booked the Sydney Whale Watching Cruise.",
+            "source": "2024 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body 2 · Goodwill",
+        "what": "如资料允许，另列额外补偿及实际权益。",
+        "examples": [
+          {
+            "text": "As a gesture of goodwill, we would like to offer [benefit].",
+            "source": "Pattern"
+          },
+          {
+            "text": "as a gesture of goodwill",
+            "source": "2024 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Closing · Reassurance",
+        "what": "再次致歉并感谢理解，不承诺资料未给出的补偿。",
+        "examples": [
+          {
+            "text": "We hope that [remedy] helps make up for [inconvenience].",
+            "source": "Pattern"
+          },
+          {
+            "text": "We are truly sorry for the inconvenience caused and appreciate your understanding.",
+            "source": "2024 · T9"
+          }
+        ]
+      }
+    ],
+    "Email|Feedback": [
+      {
+        "title": "Paragraph 1 · Context",
+        "what": "先认可对方工作，或直接交代内部修改的必要性。",
+        "examples": [
+          {
+            "text": "Thank you for [work]. Having reviewed it, we would like to suggest [changes].",
+            "source": "Pattern"
+          },
+          {
+            "text": "We have reviewed it and would like to request some changes.",
+            "source": "2013 · T9"
+          },
+          {
+            "text": "I regret to inform you that our promotional poster for the Victoria Cup has faced significant criticism and needs to be revised.",
+            "source": "2021 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Body · Issue → revision",
+        "what": "按问题逐项给出反馈、依据和可执行的修改要求。",
+        "examples": [
+          {
+            "text": "We noticed that [issue], so we kindly ask you to [revision].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Making the color a bit darker could improve contrast and readability.",
+            "source": "2018 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Closing · Deadline",
+        "what": "明确交付要求和截止日期，以感谢或合作期待收尾。",
+        "examples": [
+          {
+            "text": "Please submit the revised [work] by [deadline].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Finally, please remember to submit the revised article by the deadline of April 30th.",
+            "source": "2013 · T9"
+          }
+        ]
+      }
+    ],
+    "Email|Refusal": [
+      {
+        "title": "Paragraph 1 · Acknowledge & decline",
+        "what": "先感谢请求，再委婉但明确地拒绝。",
+        "examples": [
+          {
+            "text": "Thank you for your request regarding [matter]. Unfortunately, we are unable to [request].",
+            "source": "Pattern"
+          },
+          {
+            "text": "we are unable to approve your request due to several concerns regarding the capsule’s condition.",
+            "source": "2020 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Body 1 · Reasons",
+        "what": "逐项说明客观限制，避免指责对方。",
+        "examples": [
+          {
+            "text": "For [safety / practical] reasons, [requirement]. Therefore, [constraint].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Secondly, for safety reasons, all volunteer ball kids must be at least 11 years old.",
+            "source": "2021 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body 2 · Alternative",
+        "what": "转折后提供真正可行的替代方案或支持。",
+        "examples": [
+          {
+            "text": "However, we would still like to help out by [alternative].",
+            "source": "Pattern"
+          },
+          {
+            "text": "However, we would still like to help out.",
+            "source": "2020 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Closing · Maintain goodwill",
+        "what": "表达善意、歉意或回复期待，维护双方关系。",
+        "examples": [
+          {
+            "text": "Once again, we apologise for being unable to fulfil your request.",
+            "source": "Pattern"
+          },
+          {
+            "text": "We hope these gestures will be meaningful to your organization.",
+            "source": "2021 · T8"
+          }
+        ]
+      }
+    ],
+    "Email|Response to concerns": [
+      {
+        "title": "Paragraph 1 · Acknowledge",
+        "what": "回应来信并表明将逐一解答对方疑虑。",
+        "examples": [
+          {
+            "text": "Thank you for your email. I hope to address your concerns with the following information.",
+            "source": "Pattern"
+          },
+          {
+            "text": "Thank you for your reply, and I hope to address your concerns with the following information.",
+            "source": "2016 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body · Concern → evidence → assurance",
+        "what": "每项疑虑后紧接事实依据及具体保障措施。",
+        "examples": [
+          {
+            "text": "Regarding your concern about [issue], please rest assured that [measure].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Regarding your concern about the display being too bright at night, please rest assured that we understand your worries about light pollution.",
+            "source": "2022 · T9"
+          },
+          {
+            "text": "To ensure the safety of the plough, our staff will take excellent care of any valuable borrowed items.",
+            "source": "2016 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Closing · Reassurance",
+        "what": "重申保障或诚意，并按情况请求许可或邀请进一步查询。",
+        "examples": [
+          {
+            "text": "We hope this information alleviates your concerns.",
+            "source": "Pattern"
+          },
+          {
+            "text": "Should you have further inquiries, I would be more than happy to provide you with additional information.",
+            "source": "2022 · T9"
+          }
+        ]
+      }
+    ],
+    "Email|Notification": [
+      {
+        "title": "Paragraph 1 · Notice",
+        "what": "直接告知通知事项、对象及是否必须参与。",
+        "examples": [
+          {
+            "text": "Please note that all staff members are required to [action].",
+            "source": "Pattern"
+          },
+          {
+            "text": "you are required to attend three training courses aimed at improving the overall quality of our team.",
+            "source": "2023 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body · Arrangements & outcomes",
+        "what": "按课程或事项分段，写清内容、安排和员工收益。",
+        "examples": [
+          {
+            "text": "The [course] is provided by [provider]. You will learn how to [skill].",
+            "source": "Pattern"
+          },
+          {
+            "text": "You will also learn how to maintain important emergency routes that could be vital for survival.",
+            "source": "2023 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Closing · Incentive / action",
+        "what": "交代考核、奖励或下一步要求，保持友好而明确。",
+        "examples": [
+          {
+            "text": "All training will count towards [assessment].",
+            "source": "Pattern"
+          },
+          {
+            "text": "An extra day off work will be granted to the first ten people who complete all three courses.",
+            "source": "2023 · T9"
+          }
+        ]
+      }
+    ],
+    "Email|Request / negotiation": [
+      {
+        "title": "Paragraph 1 · Context",
+        "what": "承接对方来信并说明请求或协商事项。",
+        "examples": [
+          {
+            "text": "Thank you for your response regarding [matter]. We are writing to [request].",
+            "source": "Pattern"
+          },
+          {
+            "text": "We are writing to provide follow-up details regarding our table booking.",
+            "source": "2018 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body 1 · Proposal & mutual benefit",
+        "what": "说明具体方案，并在需要时强调双方收益。",
+        "examples": [
+          {
+            "text": "By [action], we can [mutual benefit].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Additionally, filming at The Peak Sky Deck would benefit both the venue and Hong Kong tourism.",
+            "source": "2015 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body 2 · Conditions / concerns",
+        "what": "回应限制，给出具体安排或有理由的协商条件。",
+        "examples": [
+          {
+            "text": "Regarding your concerns about [issue], we will [measure].",
+            "source": "Pattern"
+          },
+          {
+            "text": "We plan to film from midnight, after business hours, and it will take only six hours, ensuring minimal disruption to your operations.",
+            "source": "2015 · T9"
+          },
+          {
+            "text": "could you kindly offer us a 50% discount?",
+            "source": "2018 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Closing · Request a decision",
+        "what": "礼貌请求同意或回复，不把尚未批准的请求写成决定。",
+        "examples": [
+          {
+            "text": "We hope you will consider our request and look forward to your reply.",
+            "source": "Pattern"
+          },
+          {
+            "text": "I look forward to working with you.",
+            "source": "2015 · T9"
+          }
+        ]
+      }
+    ],
+    "Email|Business arrangements": [
+      {
+        "title": "Paragraph 1 · Requirements",
+        "what": "交代身份、合作项目和采购或生产需求。",
+        "examples": [
+          {
+            "text": "I am writing on behalf of [organisation] to discuss [requirements].",
+            "source": "Pattern"
+          },
+          {
+            "text": "I am writing on behalf of North Star Artists to discuss the products we need for production in May.",
+            "source": "2015 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body 1 · Specifications",
+        "what": "按产品或项目列清规格、材质及其他要求。",
+        "examples": [
+          {
+            "text": "Please ensure that [specific requirement].",
+            "source": "Pattern"
+          },
+          {
+            "text": "The second product is Bubblegum keychains, which should be made of metal, not plastic.",
+            "source": "2015 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body 2 · Logistics",
+        "what": "另列数量、交付日期和其他共同条件。",
+        "examples": [
+          {
+            "text": "We need at least [quantity] of each item, ready by [deadline].",
+            "source": "Pattern"
+          },
+          {
+            "text": "In addition to the designs, our manufacturing requirements are as follows:",
+            "source": "2015 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Closing · Confirmation",
+        "what": "请求报价、确认或后续联系。",
+        "examples": [
+          {
+            "text": "Please provide us with a quote for [items].",
+            "source": "Pattern"
+          },
+          {
+            "text": "If you have any questions, please contact me for further details.",
+            "source": "2015 · T8"
+          }
+        ]
+      }
+    ],
+    "Report|Incident": [
+      {
+        "title": "Introduction · Scope",
+        "what": "说明调查对象及报告范围。",
+        "examples": [
+          {
+            "text": "This report examines [incident], its causes and possible preventive measures.",
+            "source": "Pattern"
+          },
+          {
+            "text": "This report is written to evaluate the moth problem in the library, including how this happened, information about the current situation and recommendations.",
+            "source": "2026 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Findings · What happened",
+        "what": "按时间顺序交代经过、人员影响及已采取的措施。",
+        "examples": [
+          {
+            "text": "According to [record/witness], the incident happened as follows.",
+            "source": "Pattern"
+          },
+          {
+            "text": "According to the standard medical examination form, the incident happened as follows.",
+            "source": "2020 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Causes / current situation",
+        "what": "用调查结果说明原因，并区分已确认事实与尚待调查的情况。",
+        "examples": [
+          {
+            "text": "It was found that [cause].",
+            "source": "Pattern"
+          },
+          {
+            "text": "It was found that motor failure was caused by a storm.",
+            "source": "2020 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Recommendations",
+        "what": "针对已发现的原因提出预防或补救措施。",
+        "examples": [
+          {
+            "text": "It is recommended that [action] to prevent similar incidents.",
+            "source": "Pattern"
+          },
+          {
+            "text": "as a preventive measure",
+            "source": "2020 · T9"
+          },
+          {
+            "text": "the whole section of carpet in the far corner of the Adults Section should be replaced by a new one.",
+            "source": "2026 · T9"
+          }
+        ]
+      }
+    ],
+    "Report|Evaluation": [
+      {
+        "title": "Introduction · Scope",
+        "what": "交代评估对象与标准；若只写正文则直接列问题。",
+        "examples": [
+          {
+            "text": "Below, I will outline the advantages and disadvantages of [options].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Below, I will outline the advantages and disadvantages of each option.",
+            "source": "2018 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body · Evidence by category",
+        "what": "按方案或问题分组，分别列事实、数据、利弊及影响。",
+        "examples": [
+          {
+            "text": "One advantage is [benefit]. However, another drawback is [limitation].",
+            "source": "Pattern"
+          },
+          {
+            "text": "The downside is that only the competition winner receives the promised rewards and support.",
+            "source": "2018 · T8"
+          },
+          {
+            "text": "An online survey revealed that while the number of signs is sufficient, the letter size is too small and the colors are not eye-catching enough.",
+            "source": "2016 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Assessment",
+        "what": "仅按任务要求比较、归纳或提出建议，不擅自选定方案。",
+        "examples": [
+          {
+            "text": "Based on [criteria], [option/measure] would [effect].",
+            "source": "Pattern"
+          },
+          {
+            "text": "This concludes the funding report for “Escape to Hong Kong Island” regarding Gamezstart and the Acorn Grant.",
+            "source": "2018 · T8"
+          }
+        ]
+      }
+    ],
+    "Article|Editorial": [
+      {
+        "title": "Opening · Issue & stance",
+        "what": "引出争议或社会议题，明确文章立场。",
+        "examples": [
+          {
+            "text": "However, it is important to consider whether [claim].",
+            "source": "Pattern"
+          },
+          {
+            "text": "However, it is important to consider whether tourism solely brings negative consequences to countries.",
+            "source": "2013 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Body · Claims & evidence",
+        "what": "按论点展开，用例子、数据或社会影响支撑观点。",
+        "examples": [
+          {
+            "text": "For instance, [example]. This demonstrates that [point].",
+            "source": "Pattern"
+          },
+          {
+            "text": "For instance, local residents and tourists can mutually benefit from each other.",
+            "source": "2013 · T10"
+          },
+          {
+            "text": "Despite the numerous difficulties and pressures faced by newcomers, community assistance in Hong Kong effectively mitigates these problems.",
+            "source": "2012 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Judgement / action",
+        "what": "回应争议并提出读者可以采取的行动。",
+        "examples": [
+          {
+            "text": "While [concession], [main judgement]. Let’s [action].",
+            "source": "Pattern"
+          },
+          {
+            "text": "So, let’s strive to be encouraging and helpful tourists!",
+            "source": "2013 · T10"
+          }
+        ]
+      }
+    ],
+    "Article|Feature": [
+      {
+        "title": "Opening · Lead",
+        "what": "用今昔对比或问题引起兴趣，并引出资料来源。",
+        "examples": [
+          {
+            "text": "Today, [current situation]. But what was it like in [period]?",
+            "source": "Pattern"
+          },
+          {
+            "text": "We asked the manager of Dragon Hotel to shed some light on this.",
+            "source": "2013 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body · Thematic comparison",
+        "what": "按交通、习惯等主题作比较，用具体细节增强可读性。",
+        "examples": [
+          {
+            "text": "Back then, [past situation]. Today, [contrast].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Today, the amount of luggage has decreased, and travel has become more accessible and convenient.",
+            "source": "2013 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Significance",
+        "what": "说明变化的意义或以贴近读者的感想结束。",
+        "examples": [
+          {
+            "text": "As [change] has occurred over time, [result].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Let’s cherish the present and make the most of our journeys!",
+            "source": "2013 · T8"
+          }
+        ]
+      }
+    ],
+    "Article|Promotion": [
+      {
+        "title": "Opening · Event & hook",
+        "what": "点明活动时间、主题或亮点，邀请读者继续阅读。",
+        "examples": [
+          {
+            "text": "Read on to learn more about [event]!",
+            "source": "Pattern"
+          },
+          {
+            "text": "Read on to learn more about the upcoming events!",
+            "source": "2025 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body · Activities & benefits",
+        "what": "每段介绍一项活动，并说明参与者可获得的益处。",
+        "examples": [
+          {
+            "text": "You can [activity], where you will [benefit].",
+            "source": "Pattern"
+          },
+          {
+            "text": "You can improve your focus and attention span by joining this event.",
+            "source": "2025 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body · Social proof",
+        "what": "若资料有过往评价，选取能增强吸引力的反馈。",
+        "examples": [
+          {
+            "text": "Some participants were impressed by [highlight].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Some were impressed by the wide variety of meaningful activities, which were very useful!",
+            "source": "2025 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Invitation",
+        "what": "用亲切问句或祈使句邀请参加。",
+        "examples": [
+          {
+            "text": "What are you waiting for? Come and join us!",
+            "source": "Pattern"
+          },
+          {
+            "text": "What are you waiting for?",
+            "source": "2025 · T8"
+          }
+        ]
+      }
+    ],
+    "Article|Response to criticism": [
+      {
+        "title": "Opening · Identify the claim",
+        "what": "说明争议来源，并表明文章将澄清事实。",
+        "examples": [
+          {
+            "text": "We would like to address the claims made by [source].",
+            "source": "Pattern"
+          },
+          {
+            "text": "We would like to address the claims made by Gossip Week.",
+            "source": "2015 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Body · Claim → counter-evidence",
+        "what": "先准确转述指控，再按事实与证据澄清。",
+        "examples": [
+          {
+            "text": "We would like to clarify that [fact].",
+            "source": "Pattern"
+          },
+          {
+            "text": "We believe there has been a misunderstanding and that Gossip Week’s claims are not accurate.",
+            "source": "2015 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Wider context",
+        "what": "用相关例证强化观点，并提出合理期待。",
+        "examples": [
+          {
+            "text": "These incidents highlight that [conclusion].",
+            "source": "Pattern"
+          },
+          {
+            "text": "These incidents highlight that paparazzi claims are not always true, and we hope negative comments can be stopped.",
+            "source": "2015 · T10"
+          }
+        ]
+      }
+    ],
+    "Speech / Script|Introduction": [
+      {
+        "title": "Opening · Topic",
+        "what": "以称呼、问句或简短背景引出主题，已有开头不重复。",
+        "examples": [
+          {
+            "text": "Today, we are going to talk about [topic]. First, let me give a brief background about it.",
+            "source": "Pattern"
+          },
+          {
+            "text": "First, let me give a brief background about it.",
+            "source": "2014 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body 1 · Explain the subject",
+        "what": "介绍对象是什么、如何运作及关键特色。",
+        "examples": [
+          {
+            "text": "What is [topic]? Let me explain how it works.",
+            "source": "Pattern"
+          },
+          {
+            "text": "What is it? You may be wondering.",
+            "source": "2026 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body 2 · Evidence / concerns",
+        "what": "按主题补充例子或证据，必要时回应听众疑虑。",
+        "examples": [
+          {
+            "text": "Moving on from [point], [next point].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Isn’t it exciting to hear?",
+            "source": "2022 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Takeaway",
+        "what": "回扣主题，按场合邀请体验或感谢听众。",
+        "examples": [
+          {
+            "text": "I hope you’ve gained a better understanding of [topic].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Enjoy the rest of the open day, and thank you for your attention!",
+            "source": "2014 · T9"
+          }
+        ]
+      }
+    ],
+    "Speech / Script|Activity briefing": [
+      {
+        "title": "Opening · Role & scenario",
+        "what": "用符合年龄的称呼和情境引入任务。",
+        "examples": [
+          {
+            "text": "Good morning, [role]! Today, we have a challenge for you.",
+            "source": "Pattern"
+          },
+          {
+            "text": "Good morning, little astronauts!",
+            "source": "2020 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body · Context & problem",
+        "what": "用生动、易懂的语言交代限制和需要解决的问题。",
+        "examples": [
+          {
+            "text": "One of the biggest concerns about [situation] is [problem].",
+            "source": "Pattern"
+          },
+          {
+            "text": "One of the biggest concerns about staying here on Tarkov is the weather.",
+            "source": "2020 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Instructions",
+        "what": "说明分组、时间、成果要求并号召开始。",
+        "examples": [
+          {
+            "text": "Now that you have some basic information about [topic], [instructions].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Are you ready? Three, two, one, off you go!",
+            "source": "2020 · T8"
+          }
+        ]
+      }
+    ],
+    "Letter|Invitation": [
+      {
+        "title": "Paragraph 1 · Invitation",
+        "what": "表明身份、活动和邀请对象承担的角色。",
+        "examples": [
+          {
+            "text": "I am writing on behalf of [organisation] to invite you to [event/role].",
+            "source": "Pattern"
+          },
+          {
+            "text": "We would be delighted if you could participate in the following activities.",
+            "source": "2017 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Body 1 · Why you / benefits",
+        "what": "针对受邀者说明邀请理由、个人价值或参与收益。",
+        "examples": [
+          {
+            "text": "We believe you are the perfect choice for this special occasion.",
+            "source": "Pattern"
+          },
+          {
+            "text": "We believe you are the perfect choice for this special occasion.",
+            "source": "2017 · T10"
+          },
+          {
+            "text": "You will get to know your children and their teachers better.",
+            "source": "2025 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Body 2 · Role & arrangements",
+        "what": "说明受邀者需要做什么及参与条件。",
+        "examples": [
+          {
+            "text": "You will be asked to [preparation]. During the event, you may [duties].",
+            "source": "Pattern"
+          },
+          {
+            "text": "You will be asked to attend a brief session before volunteering.",
+            "source": "2025 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Closing · Reply / sign-up",
+        "what": "礼貌邀请确认或报名，并表达期待。",
+        "examples": [
+          {
+            "text": "If you are interested in [role], please [action].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Please let us know your decision at your earliest convenience.",
+            "source": "2017 · T10"
+          }
+        ]
+      }
+    ],
+    "Letter|Response to criticism": [
+      {
+        "title": "Paragraph 1 · Context & role",
+        "what": "指出来信及争议，说明代表谁作出回应。",
+        "examples": [
+          {
+            "text": "I am writing in response to [letter] regarding [issue].",
+            "source": "Pattern"
+          },
+          {
+            "text": "As an assistant at the hospital, I’d like to offer our perspective and clarify some misunderstandings.",
+            "source": "2014 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Body · Concern → response",
+        "what": "每段先回应一项批评，再给事实、证据或新措施。",
+        "examples": [
+          {
+            "text": "We understand your concern. To address this issue, we have decided to [measure].",
+            "source": "Pattern"
+          },
+          {
+            "text": "We understand your concern.",
+            "source": "2021 · T9"
+          },
+          {
+            "text": "To begin with, we do not endorse the exotic pet trade.",
+            "source": "2014 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Closing · Public reassurance",
+        "what": "归纳机构立场，礼貌表达希望已消除疑虑。",
+        "examples": [
+          {
+            "text": "We hope this letter helps to address your concerns.",
+            "source": "Pattern"
+          },
+          {
+            "text": "We hope this letter helps to address some of Ms. Geeta Singh’s and other audience members’ concerns.",
+            "source": "2021 · T9"
+          }
+        ]
+      }
+    ],
+    "Website / Information|Introduction": [
+      {
+        "title": "Opening · Identify the subject",
+        "what": "说明介绍对象及用途：调查、地点或节目。",
+        "examples": [
+          {
+            "text": "[Topic] refers to [definition].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Communication barriers are factors that hinder the exchange of information, making it difficult to understand messages.",
+            "source": "2012 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body · Key information",
+        "what": "按因素、历史特色或剧情组织资料，突出读者关心的内容。",
+        "examples": [
+          {
+            "text": "What makes [place/product] special?",
+            "source": "Pattern"
+          },
+          {
+            "text": "What makes Wang Chung Farmhouse and Village special?",
+            "source": "2016 · T9"
+          },
+          {
+            "text": "Rebecca Chin stars as Sammi, who leads a normal life until she removes the lenses provided by the corporation, which deceive employees.",
+            "source": "2019 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Transition / invitation",
+        "what": "调查引向结果，地点邀请参观，节目突出意义。",
+        "examples": [
+          {
+            "text": "[Organisation] conducted a survey on [topic], and these are the findings.",
+            "source": "Pattern"
+          },
+          {
+            "text": "The Cultural Commons conducted an online survey on communication barriers, and these are the findings.",
+            "source": "2012 · T8"
+          }
+        ]
+      }
+    ],
+    "Website / Information|Advice": [
+      {
+        "title": "Opening / headings",
+        "what": "按读者问题设置小标题，必要时说明页面面向谁。",
+        "examples": [
+          {
+            "text": "This information page provides advice on [topic], especially for [audience].",
+            "source": "Pattern"
+          },
+          {
+            "text": "This information page provides advice on becoming a veterinary nurse, especially for school leavers.",
+            "source": "2014 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body · Explain → advise",
+        "what": "每项先解释问题或原因，再给具体可执行的建议。",
+        "examples": [
+          {
+            "text": "To avoid [problem], it’s best to [action].",
+            "source": "Pattern"
+          },
+          {
+            "text": "To avoid misunderstanding, it’s best to keep your arms in a neutral position, such as loosely clasped in front of you.",
+            "source": "2012 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Further information",
+        "what": "如有必要提示限制或获取更多信息的渠道。",
+        "examples": [
+          {
+            "text": "If you are interested, please feel free to find more information on [source].",
+            "source": "Pattern"
+          },
+          {
+            "text": "If you are interested, please feel free to find more information on our website!",
+            "source": "2014 · T8"
+          }
+        ]
+      }
+    ],
+    "Website / Information|Company profile": [
+      {
+        "title": "Opening · Identity / origin",
+        "what": "介绍机构使命或创立缘由。",
+        "examples": [
+          {
+            "text": "[Company] is committed to [mission].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Dragon Peak Properties (DPP) is committed to environmental protection in Hong Kong.",
+            "source": "2017 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body · Milestones / evidence",
+        "what": "按时间或项目组织成就、数据与正在开展的工作。",
+        "examples": [
+          {
+            "text": "In recent years, [company] has [achievement].",
+            "source": "Pattern"
+          },
+          {
+            "text": "In recent years, DPP has made significant strides.",
+            "source": "2017 · T9"
+          },
+          {
+            "text": "After 6 months, she officially established our company in 1981.",
+            "source": "2022 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Commitment",
+        "what": "表达未来愿景或机构承诺并感谢读者支持。",
+        "examples": [
+          {
+            "text": "We hope for your continued support in our efforts to [goal].",
+            "source": "Pattern"
+          },
+          {
+            "text": "It is hoped that the inspiring story of Shiny Diamond Lighting continues with the support of our customers.",
+            "source": "2022 · T8"
+          }
+        ]
+      }
+    ],
+    "Website / Information|Response to criticism": [
+      {
+        "title": "Opening · Public statement",
+        "what": "指出事件及公告目的，必要时先致歉。",
+        "examples": [
+          {
+            "text": "This announcement is made to address [issue].",
+            "source": "Pattern"
+          },
+          {
+            "text": "This announcement is made to address issues that happened in our latest video",
+            "source": "2023 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body · Concern → clarification",
+        "what": "按公众疑虑逐项指出所见事实、遗漏背景及解释。",
+        "examples": [
+          {
+            "text": "However, we would like to clarify that [fact].",
+            "source": "Pattern"
+          },
+          {
+            "text": "We are here to clarify that the tea towel he used was definitely clean.",
+            "source": "2023 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Trust",
+        "what": "总结澄清目的并礼貌感谢理解。",
+        "examples": [
+          {
+            "text": "We hope the above clarifications help explain the misunderstandings.",
+            "source": "Pattern"
+          },
+          {
+            "text": "We apologize again for all the confusion caused. Thank you for your understanding.",
+            "source": "2023 · T8"
+          }
+        ]
+      }
+    ],
+    "Summary|Meeting summary": [
+      {
+        "title": "Opening · Scope",
+        "what": "说明需要归纳的意见类别，不增加自己的判断。",
+        "examples": [
+          {
+            "text": "The features recommended to be retained and those suggested for removal are discussed below.",
+            "source": "Pattern"
+          },
+          {
+            "text": "The features recommended to be retained and those suggested for removal are discussed below.",
+            "source": "2017 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body 1 · Retain / remove",
+        "what": "把保留、删除的项目与对应理由归在一起。",
+        "examples": [
+          {
+            "text": "[Group] agreed that [item] should be retained. However, [other item] was rejected because [reason].",
+            "source": "Pattern"
+          },
+          {
+            "text": "However, the idea of a castle was rejected as it does not fit the jungle theme.",
+            "source": "2017 · T8"
+          }
+        ]
+      },
+      {
+        "title": "Body 2 · Development suggestions",
+        "what": "再按项目归纳新建议与依据，区分建议和决定。",
+        "examples": [
+          {
+            "text": "It is proposed that [suggestion] in order to [purpose].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Another suggestion is to transform the lake from the initial concept into an aquarium.",
+            "source": "2017 · T8"
+          }
+        ]
+      }
+    ],
+    "Advertisement|Promotion": [
+      {
+        "title": "Opening · Hook",
+        "what": "用问句或读者需求吸引注意并引出宣传对象。",
+        "examples": [
+          {
+            "text": "Have you ever imagined what it’s like to [experience]? Well, look no further than [product/event].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Have you ever imagined what it’s like to experience a fishing tour?",
+            "source": "2024 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Body · Features → benefits",
+        "what": "逐项介绍特色，再用 you 强调读者将获得什么。",
+        "examples": [
+          {
+            "text": "With [offer], you’ll enjoy [benefit]. And that’s not all!",
+            "source": "Pattern"
+          },
+          {
+            "text": "Moreover, with our tour package, you’ll enjoy a free buffet lunch provided by iSea Caterers .",
+            "source": "2024 · T10"
+          },
+          {
+            "text": "Wait, there’s more!",
+            "source": "2023 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Practical information",
+        "what": "将日期、参与方式及限制融入宣传内容。",
+        "examples": [
+          {
+            "text": "All you have to do is [action].",
+            "source": "Pattern"
+          },
+          {
+            "text": "All you have to do is vote for free through the Teen Net Chef app and enjoy watching your chosen dish being made by Puddle on your TV screen.",
+            "source": "2023 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Ending · Call to action",
+        "what": "用祈使句或问句鼓励预订、观看或参与。",
+        "examples": [
+          {
+            "text": "Don’t forget to [action] – we can’t wait to see you!",
+            "source": "Pattern"
+          },
+          {
+            "text": "Don’t forget to mark your calendars—we can’t wait to have you on board.",
+            "source": "2024 · T10"
+          }
+        ]
+      }
+    ],
+    "Proposal|Event planning": [
+      {
+        "title": "Introduction · Proposal & aims",
+        "what": "交代项目背景、建议内容及希望实现的目标。",
+        "examples": [
+          {
+            "text": "[Organisation] wishes to propose [initiative] for [project].",
+            "source": "Pattern"
+          },
+          {
+            "text": "the Victoria Harbour Library wishes to propose the People Library for this year’s project.",
+            "source": "2026 · T10"
+          }
+        ]
+      },
+      {
+        "title": "Body 1 · What & how",
+        "what": "介绍活动形式、参与方式及必要安排。",
+        "examples": [
+          {
+            "text": "The proposed [activity] involves [details].",
+            "source": "Pattern"
+          },
+          {
+            "text": "It is a type of volleyball played with the feet, head, chest, and knees—without using hands.",
+            "source": "2025 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Body 2 · Why this proposal",
+        "what": "把每项活动与目标连接，并用调查、案例或条件证明价值。",
+        "examples": [
+          {
+            "text": "Another goal is to [aim]. [Activity] aligns with this aim because [reason].",
+            "source": "Pattern"
+          },
+          {
+            "text": "Another goal is to encourage students to exercise and stay active through two physically challenging sports.",
+            "source": "2025 · T9"
+          }
+        ]
+      },
+      {
+        "title": "Conclusion · Expected impact",
+        "what": "总结预期收益，礼貌请求考虑或审批。",
+        "examples": [
+          {
+            "text": "It is sincerely hoped that this proposal will be carefully considered.",
+            "source": "Pattern"
+          },
+          {
+            "text": "Together, we believe we can enhance students’ well-being.",
+            "source": "2025 · T9"
+          }
+        ]
+      }
+    ]
+  }
+}</script><script>
+const {records,templates,variants}=JSON.parse(document.getElementById('data').textContent);
+const order=['Email','Advertisement','Report','Proposal','Article','Speech / Script','Letter','Website / Information','Summary'];
+const paths={mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',megaphone:'<path d="m3 10 18-6v14L3 13zM7 14l2 5h3l-2-4"/>',file:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/>',mic:'<rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/>',list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',download:'<path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>',chevron:'<path d="m6 9 6 6 6-6"/>'};
+const icons={'Email':'mail','Advertisement':'megaphone','Speech / Script':'mic','Letter':'mail','Website / Information':'globe','Summary':'list'};
+const svg=n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[n]||paths.file}</svg>`;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let type='Email',purpose='All',tab='Template',aud='All'; const open=new Set();const $=id=>document.getElementById(id);$('print').innerHTML=svg('download');$('print').onclick=()=>window.print();
+function base(){return records.filter(r=>r.type===type&&(purpose==='All'||r.purpose===purpose))}function selected(){return base().filter(r=>aud==='All'||r.audience===aud).sort((a,b)=>b.year-a.year||a.task-b.task)}
+function render(){let items=selected();$('tiles').innerHTML=order.map(t=>`<button class="tile ${t===type?'active':''}" data-type="${esc(t)}" aria-pressed="${t===type}">${svg(icons[t])}<span>${esc(t)}<small>${records.filter(r=>r.type===t).length}</small></span></button>`).join('');$('typeTitle').textContent=type;let purposes=['All',...new Set(records.filter(r=>r.type===type).map(r=>r.purpose))];$('chips').innerHTML=purposes.map(p=>`<button class="chip ${p===purpose?'active':''}" data-purpose="${esc(p)}" aria-pressed="${p===purpose}">${esc(p)}</button>`).join('');$('tabs').innerHTML=['Questions','Template','Samples'].map(t=>`<button role="tab" aria-selected="${t===tab}" class="tab ${t===tab?'active':''}" data-tab="${t}">${t}</button>`).join('');$('audience').innerHTML=['All',...new Set(base().map(r=>r.audience))].map(a=>`<option value="${esc(a)}" ${a===aud?'selected':''}>${a==='All'?'All audiences':esc(a)}</option>`).join('');$('count').textContent=`${items.length} task${items.length===1?'':'s'} · ${items.filter(r=>r.status!=='正文缺失').length} substantial sample${items.filter(r=>r.status!=='正文缺失').length===1?'':'s'}`;
+if(tab==='Template'){let v=variants[type+'|'+purpose];let blocks=v||templates[type];let html=`<h3>Writing Template</h3><p class="intro">${esc(type)}${purpose==='All'?' · General structure':' · '+esc(purpose)} · Pattern = 改编句型；年份 / Task = 网页范文摘录</p>`;html+=blocks.map((b,i)=>`<article class="step"><h4>${esc(b.title)}</h4><p class="what">${esc(b.what)}</p><div class="expressions">${b.examples.map(e=>`<div>${esc(e.text).replace(/\n/g,"<br>")} <span style="font-size:.72em;opacity:.7;white-space:nowrap">${esc(e.source)}</span></div>`).join('')}</div></article>`).join('');html+=`<div class="sectionhead" style="margin-top:24px"><h3>Related Questions & Samples</h3><button class="smallbtn" data-tab="Samples">View samples</button></div>`+items.map(r=>record(r,false)).join('');$('panel').innerHTML=html;}
+else{let isSample=tab==='Samples';$('panel').innerHTML=`<div class="sectionhead"><h3>${isSample?'Candidate Samples':'Past Paper Questions'}</h3><button class="smallbtn" id="toggleAll">${items.every(r=>open.has(tab+r.id))?'Collapse all':'Expand all'}</button></div><p class="intro">${isSample?'Source transcriptions · Website wording retained · Not verified against HKEAA scans':'Source question wording · Year, Task, Purpose & Audience'}</p>`+(items.length?items.map(r=>record(r,isSample)).join(''):'<div class="empty">No matching tasks.</div>');$('toggleAll').onclick=()=>{let all=items.every(r=>open.has(tab+r.id));items.forEach(r=>all?open.delete(tab+r.id):open.add(tab+r.id));render()};}}
+function record(r,showSample){let isOpen=open.has(tab+r.id),partial=r.status==='正文缺失',note=r.note||'';let sub=`${r.purpose} · ${r.audience}${partial?' · Fragment':''}`;return `<article class="record ${isOpen?'open':''}"><button class="record-head" data-record="${r.id}" aria-expanded="${isOpen}"><span><strong>${r.year} · Task ${r.task}</strong><span class="sub">${esc(sub)}</span></span>${svg('chevron')}</button><div class="record-body"><h4 class="label">Question</h4><div class="question">${r.question}</div>${note?`<div class="note">${esc(note)}</div>`:''}${showSample?`<h4 class="label">Candidate response · ${esc(r.label)}</h4>${partial?'<div class="note">Source contains only a fragment. No replacement text has been invented.</div>':''}<p class="what" style="margin:8px 0 12px">${esc(r.organization)}</p><div class="sample">${r.sample}</div>`:`<button class="backlink" data-sample="${r.id}">Read candidate sample</button>`}<p class="source"><a href="${esc(r.source)}" target="_blank" rel="noopener">DSE TREASURE source</a> · ${r.year} Task ${r.task}</p></div></article>`}
+document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.type){type=b.dataset.type;purpose='All';aud='All';render()}else if(b.dataset.purpose){purpose=b.dataset.purpose;aud='All';render()}else if(b.dataset.tab){tab=b.dataset.tab;render()}else if(b.dataset.record){let k=tab+b.dataset.record;open.has(k)?open.delete(k):open.add(k);render()}else if(b.dataset.sample){tab='Samples';open.add(tab+b.dataset.sample);render()}});$('audience').onchange=e=>{aud=e.target.value;render()};render();
+</script></body></html>
